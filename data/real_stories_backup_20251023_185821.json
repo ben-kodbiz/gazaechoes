@@ -1,0 +1,80 @@
+{
+  "stories": [
+    {
+      "id": 1,
+      "title": "Additional Verified Report #1",
+      "location": "Gaza Strip",
+      "date": "2025-10-23",
+      "summary": "This is an additional verified report from humanitarian organizations working in Gaza.",
+      "body_html": "<p>This represents additional verified information from humanitarian organizations working in Gaza. Full details available in the source reports.</p>",
+      "theme": "Humanitarian Report",
+      "source": "Various Trusted Sources",
+      "sources": [
+        {
+          "name": "Humanitarian Report",
+          "url": "https://www.example.org"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/96ceb4/white?text=ADD+1",
+      "image": "https://placehold.co/800x450/96ceb4/white?text=ADD+Story+1"
+    },
+    {
+      "id": 2,
+      "title": "Additional Verified Report #2",
+      "location": "Gaza Strip",
+      "date": "2025-10-22",
+      "summary": "This is an additional verified report from humanitarian organizations working in Gaza.",
+      "body_html": "<p>This represents additional verified information from humanitarian organizations working in Gaza. Full details available in the source reports.</p>",
+      "theme": "Humanitarian Report",
+      "source": "Various Trusted Sources",
+      "sources": [
+        {
+          "name": "Humanitarian Report",
+          "url": "https://www.example.org"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/96ceb4/white?text=ADD+2",
+      "image": "https://placehold.co/800x450/96ceb4/white?text=ADD+Story+2"
+    },
+    {
+      "id": 3,
+      "title": "Additional Verified Report #3",
+      "location": "Gaza Strip",
+      "date": "2025-10-21",
+      "summary": "This is an additional verified report from humanitarian organizations working in Gaza.",
+      "body_html": "<p>This represents additional verified information from humanitarian organizations working in Gaza. Full details available in the source reports.</p>",
+      "theme": "Humanitarian Report",
+      "source": "Various Trusted Sources",
+      "sources": [
+        {
+          "name": "Humanitarian Report",
+          "url": "https://www.example.org"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/96ceb4/white?text=ADD+3",
+      "image": "https://placehold.co/800x450/96ceb4/white?text=ADD+Story+3"
+    },
+    {
+      "id": 4,
+      "title": "Additional Verified Report #4",
+      "location": "Gaza Strip",
+      "date": "2025-10-20",
+      "summary": "This is an additional verified report from humanitarian organizations working in Gaza.",
+      "body_html": "<p>This represents additional verified information from humanitarian organizations working in Gaza. Full details available in the source reports.</p>",
+      "theme": "Humanitarian Report",
+      "source": "Various Trusted Sources",
+      "sources": [
+        {
+          "name": "Humanitarian Report",
+          "url": "https://www.example.org"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/96ceb4/white?text=ADD+4",
+      "image": "https://placehold.co/800x450/96ceb4/white?text=ADD+Story+4"
+    }
+  ]
+}

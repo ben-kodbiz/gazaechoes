@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Manual Story Submission - Echoes of Gaza</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .submission-container {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    textarea {
+      height: 150px;
+      resize: vertical;
+    }
+    .tags-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 10px 0;
+    }
+    .tag-checkbox {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .btn {
+      background: #c00;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .btn:hover {
+      background: #a00;
+    }
+    .btn-secondary {
+      background: #666;
+    }
+    .btn-secondary:hover {
+      background: #555;
+    }
+    .preview {
+      margin-top: 20px;
+      padding: 15px;
+      background: #f0f0f0;
+      border-radius: 4px;
+    }
+    .notification {
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 4px;
+      display: none;
+    }
+    .notification.success {
+      background: #d4edda;
+      color: #155724;
+      border: 1px solid #c3e6cb;
+    }
+    .notification.error {
+      background: #f8d7da;
+      color: #721c24;
+      border: 1px solid #f5c6cb;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Manual Story Submission</h1>
+    <p class="tagline">Paste and submit verified stories for Echoes of Gaza</p>
+  </header>
+
+  <div class="submission-container">
+    <form id="storyForm">
+      <div class="form-group">
+        <label for="title">Story Title:</label>
+        <input type="text" id="title" name="title" required placeholder="Enter story title">
+      </div>
+
+      <div class="form-group">
+        <label for="location">Location:</label>
+        <input type="text" id="location" name="location" required placeholder="e.g., Gaza City, Khan Younis, Rafah">
+      </div>
+
+      <div class="form-group">
+        <label for="date">Date (YYYY-MM-DD):</label>
+        <input type="date" id="date" name="date" required>
+      </div>
+
+      <div class="form-group">
+        <label for="summary">Summary:</label>
+        <textarea id="summary" name="summary" required placeholder="Brief summary of the story (200 characters max)"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="body">Story Content:</label>
+        <textarea id="body" name="body" required placeholder="Full story content in plain text or HTML"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="source">Source:</label>
+        <input type="text" id="source" name="source" placeholder="URL or name of source">
+      </div>
+
+      <div class="form-group">
+        <label>Tags (select all that apply):</label>
+        <div class="tags-container" id="tagsContainer">
+          <div class="tag-checkbox">
+            <input type="checkbox" id="tag-humanitarian" value="Humanitarian Crisis">
+            <label for="tag-humanitarian">Humanitarian Crisis</label>
+          </div>
+          <div class="tag-checkbox">
+            <input type="checkbox" id="tag-medical" value="Medical Emergency">
+            <label for="tag-medical">Medical Emergency</label>
+          </div>
+          <div class="tag-checkbox">
+            <input type="checkbox" id="tag-infrastructure" value="Infrastructure Damage">
+            <label for="tag-infrastructure">Infrastructure Damage</label>
+          </div>
+          <div class="tag-checkbox">
+            <input type="checkbox" id="tag-education" value="Education Impact">
+            <label for="tag-education">Education Impact</label>
+          </div>
+          <div class="tag-checkbox">
+            <input type="checkbox" id="tag-refugee" value="Refugee Conditions">
+            <label for="tag-refugee">Refugee Conditions</label>
+          </div>
+          <div class="tag-checkbox">
+            <input type="checkbox" id="tag-child" value="Children and Families">
+            <label for="tag-child">Children and Families</label>
+          </div>
+          <div class="tag-checkbox">
+            <input type="checkbox" id="tag-women" value="Women's Issues">
+            <label for="tag-women">Women's Issues</label>
+          </div>
+          <div class="tag-checkbox">
+            <input type="checkbox" id="tag-rights" value="Human Rights">
+            <label for="tag-rights">Human Rights</label>
+          </div>
+          <div class="tag-checkbox">
+            <input type="checkbox" id="tag-elderly" value="Elderly Care">
+            <label for="tag-elderly">Elderly Care</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="verificationStatus">Verification Status:</label>
+        <select id="verificationStatus" name="verificationStatus">
+          <option value="true">Verified</option>
+          <option value="false">Unverified (Review Required)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <button type="submit" class="btn">Submit Story</button>
+        <button type="button" class="btn btn-secondary" id="previewBtn">Preview</button>
+        <button type="button" class="btn btn-secondary" id="resetBtn">Reset Form</button>
+      </div>
+    </form>
+
+    <div id="notification" class="notification"></div>
+
+    <div id="previewSection" class="preview" style="display: none;">
+      <h3>Story Preview</h3>
+      <div id="previewContent"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>Manual submission for verified stories only. Maintain audit trails for all submissions.</p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const form = document.getElementById('storyForm');
+      const previewBtn = document.getElementById('previewBtn');
+      const resetBtn = document.getElementById('resetBtn');
+      const previewSection = document.getElementById('previewSection');
+      const notification = document.getElementById('notification');
+      
+      // Set today's date as default
+      document.getElementById('date').valueAsDate = new Date();
+      
+      // Preview functionality
+      previewBtn.addEventListener('click', function() {
+        const formData = getFormData();
+        if (validateForm(formData)) {
+          showPreview(formData);
+          previewSection.style.display = 'block';
+        }
+      });
+      
+      // Reset form functionality
+      resetBtn.addEventListener('click', function() {
+        form.reset();
+        document.getElementById('date').valueAsDate = new Date();
+        previewSection.style.display = 'none';
+        hideNotification();
+      });
+      
+      // Form submission
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const formData = getFormData();
+        
+        if (validateForm(formData)) {
+          submitStory(formData);
+        }
+      });
+      
+      function getFormData() {
+        return {
+          title: document.getElementById('title').value,
+          location: document.getElementById('location').value,
+          date: document.getElementById('date').value,
+          summary: document.getElementById('summary').value,
+          body: document.getElementById('body').value,
+          source: document.getElementById('source').value,
+          tags: getSelectedTags(),
+          verificationStatus: document.getElementById('verificationStatus').value === 'true'
+        };
+      }
+      
+      function getSelectedTags() {
+        const checkboxes = document.querySelectorAll('#tagsContainer input[type="checkbox"]:checked');
+        return Array.from(checkboxes).map(cb => cb.value);
+      }
+      
+      function validateForm(data) {
+        if (!data.title.trim()) {
+          showNotification('Please enter a title', 'error');
+          return false;
+        }
+        
+        if (!data.location.trim()) {
+          showNotification('Please enter a location', 'error');
+          return false;
+        }
+        
+        if (!data.date) {
+          showNotification('Please enter a date', 'error');
+          return false;
+        }
+        
+        if (!data.summary.trim()) {
+          showNotification('Please enter a summary', 'error');
+          return false;
+        }
+        
+        if (!data.body.trim()) {
+          showNotification('Please enter story content', 'error');
+          return false;
+        }
+        
+        if (data.tags.length === 0) {
+          showNotification('Please select at least one tag', 'error');
+          return false;
+        }
+        
+        return true;
+      }
+      
+      function validateForm(data) {
+        if (!data.title.trim()) {
+          showNotification('Please enter a title', 'error');
+          return false;
+        }
+        
+        if (!data.location.trim()) {
+          showNotification('Please enter a location', 'error');
+          return false;
+        }
+        
+        if (!data.date) {
+          showNotification('Please enter a date', 'error');
+          return false;
+        }
+        
+        if (!data.summary.trim()) {
+          showNotification('Please enter a summary', 'error');
+          return false;
+        }
+        
+        if (!data.body.trim()) {
+          showNotification('Please enter story content', 'error');
+          return false;
+        }
+        
+        if (data.tags.length === 0) {
+          showNotification('Please select at least one tag', 'error');
+          return false;
+        }
+        
+        return true;
+      }
+      
+      function showPreview(data) {
+        const previewHtml = `
+          <h4>${data.title}</h4>
+          <p><strong>Location:</strong> ${data.location}</p>
+          <p><strong>Date:</strong> ${data.date}</p>
+          <p><strong>Summary:</strong> ${data.summary}</p>
+          <p><strong>Content:</strong> ${data.body.substring(0, 200)}${data.body.length > 200 ? '...' : ''}</p>
+          <p><strong>Tags:</strong> ${data.tags.join(', ')}</p>
+          <p><strong>Verified:</strong> ${data.verificationStatus ? 'Yes' : 'No'}</p>
+          <p><strong>Source:</strong> ${data.source || 'Not specified'}</p>
+        `;
+        document.getElementById('previewContent').innerHTML = previewHtml;
+      }
+      
+      function submitStory(data) {
+        // Get existing stories
+        fetch('data/stories.json')
+          .then(response => response.json())
+          .then(storiesData => {
+            // If storiesData is an array, use it directly, otherwise get stories from the object
+            const stories = Array.isArray(storiesData) ? storiesData : storiesData.stories;
+            
+            // Create new story object with a new ID
+            const newStory = {
+              id: stories.length > 0 ? Math.max(...stories.map(s => s.id)) + 1 : 1,
+              title: data.title,
+              location: data.location,
+              date: data.date,
+              summary: data.summary,
+              body_html: `<p>${data.body.replace(/\n/g, '</p><p>')}</p>`, // Convert newlines to paragraphs
+              theme: data.tags[0], // Use first tag as theme
+              source: data.source || 'Manual submission',
+              sources: data.source ? [{
+                name: 'Manual Source',
+                url: data.source
+              }] : [],
+              verified: data.verificationStatus,
+              thumbnail: `https://placehold.co/400x225/3a86ff/white?text=${encodeURIComponent(data.tags[0].substring(0, 3))}`,
+              image: `https://placehold.co/800x450/3a86ff/white?text=${encodeURIComponent(data.title.substring(0, 20))}`
+            };
+            
+            // Add new story to the array
+            stories.push(newStory);
+            
+            // Save updated stories back to file
+            // Since we can't write files directly from browser JavaScript,
+            // we'll create a download link for the user to save the file
+            const dataStr = JSON.stringify({stories: stories}, null, 2);
+            const dataUri = 'data:application/json;charset=utf-8,'+ encodeURIComponent(dataStr);
+            
+            const exportFileDefaultName = 'stories.json';
+            
+            const linkElement = document.createElement('a');
+            linkElement.setAttribute('href', dataUri);
+            linkElement.setAttribute('download', exportFileDefaultName);
+            linkElement.click();
+            
+            showNotification('Story submitted successfully! Please download and replace data/stories.json', 'success');
+          })
+          .catch(error => {
+            console.error('Error loading stories:', error);
+            showNotification('Error loading stories: ' + error.message, 'error');
+          });
+      }
+      
+      function showNotification(message, type) {
+        notification.textContent = message;
+        notification.className = `notification ${type}`;
+        notification.style.display = 'block';
+      }
+      
+      function hideNotification() {
+        notification.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>

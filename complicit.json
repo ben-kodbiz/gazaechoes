@@ -1,0 +1,105 @@
+{
+  "note": "This list compiles reported events over the past 50 years where the US, Germany, UK, or EU have provided assistance to Israel, particularly in contexts where Israel's actions have faced allegations of war crimes or genocide from international bodies, human rights organizations, or UN agencies. The term 'genocide' has specific legal definitions, and while South Africa's case at the ICJ has brought the allegation to the forefront, this list includes contexts where such severe accusations have been made. The entries are based on reports from journalistic sources, NGOs, and governmental records.",
+  "reports_of_assistance": [
+    {
+      "id": 1,
+      "year": "2023-2024",
+      "assisting_country": "United States",
+      "title": "Emergency Military Aid and Diplomatic Cover During Gaza War",
+      "description_of_assistance": "The Biden administration rushed over 100 airlifts of military aid, including thousands of 2,000-pound bombs and artillery shells, to Israel. It also provided diplomatic cover by vetoing multiple UN Security Council resolutions calling for a ceasefire and used a rare emergency authority to bypass congressional review on some arms sales.",
+      "context_and_allegations": "This assistance came as Israel conducted a massive military campaign in Gaza following the October 7th attack. International bodies, including the UN and ICJ, accused Israel of committing acts that could plausibly constitute genocide and warned of catastrophic civilian casualties. The US military aid was directly linked to the offensive, and the diplomatic vetoes were seen as preventing international intervention to stop the bloodshed.",
+      "reporting_source": "Reuters, Associated Press, The New York Times",
+      "link": "https://www.reuters.com/world/middle-east/us-sends-israel-more-100-arms-aid-flights-gaza-war-2024-03-05/"
+    },
+    {
+      "id": 2,
+      "year": "Ongoing since 2011",
+      "assisting_country": "United States",
+      "title": "Funding for the Iron Dome Air Defense System",
+      "description_of_assistance": "The U.S. Congress has consistently allocated hundreds of millions of dollars annually to jointly develop and fund Israel's Iron Dome system, which intercepts short-range rockets. This funding was significantly increased after 2021.",
+      "context_and_allegations": "While framed as defensive, critics argue that Iron Dome provides Israel with the strategic freedom to conduct military operations in Gaza and the West Bank with a reduced risk of domestic political fallout from rocket fire. This enables a prolonged blockade and periodic large-scale assaults, which human rights groups label as collective punishment and war crimes.",
+      "reporting_source": "U.S. Congressional Research Service, The Intercept",
+      "link": "https://crsreports.congress.gov/product/pdf/IN/IN12246"
+    },
+    {
+      "id": 3,
+      "year": "2023",
+      "assisting_country": "Germany",
+      "title": "Approval of Submarine Sale and Increased Military Aid",
+      "description_of_assistance": "Germany approved the sale of three new Dolphin-class submarines to Israel, which are reportedly capable of launching nuclear-tipped cruise missiles. Chancellor Olaf Scholz also declared Germany's 'unwavering support' for Israel and increased military shipments, including ammunition and armored vehicles, after October 7th.",
+      "context_and_allegations": "This military support was provided as Israel's military campaign in Gaza faced global condemnation and accusations of disproportionate force and war crimes. Germany cited its 'special historical responsibility' due to the Holocaust, but critics argued this support was enabling the destruction of Gaza and made Germany complicit in potential violations of international law.",
+      "reporting_source": "Deutsche Welle, Der Spiegel",
+      "link": "https://www.dw.com/en/germany-israel-submarine-sale/a-66892518"
+    },
+    {
+      "id": 4,
+      "year": "Ongoing, with spikes in 2009, 2014, 2021, 2023",
+      "assisting_country": "United Kingdom",
+      "title": "Continuation of Arms Export Licenses",
+      "description_of_assistance": "The UK government has continued to grant hundreds of millions of pounds worth of arms export licenses to Israel for military equipment, including components for aircraft, tanks, and ammunition, even during periods of intense conflict in Gaza.",
+      "context_and_allegations": "Campaign groups like Campaign Against Arms Trade (CAAT) have repeatedly challenged these licenses in court, arguing they violate UK law, which prohibits arms sales where there is a clear risk they might be used in serious violations of international humanitarian law. The UK government has consistently resisted revoking the licenses, despite evidence of civilian casualties in Gaza.",
+      "reporting_source": "The Guardian, Campaign Against Arms Trade (CAAT)",
+      "link": "https://www.caat.org.uk/resources/countries/israel"
+    },
+    {
+      "id": 5,
+      "year": "Ongoing since 2000",
+      "assisting_country": "European Union",
+      "title": "EU-Israel Association Agreement",
+      "description_of_assistance": "The EU maintains a trade and cooperation agreement with Israel that grants preferential access to EU markets. Despite repeated calls from human rights organizations and MEPs, the EU has not suspended the agreement or launched formal proceedings over Israel's settlement expansion and alleged human rights abuses in the occupied territories.",
+      "context_and_allegations": "Critics argue that by maintaining this privileged trade relationship, the EU is providing economic support that normalizes and subsidizes the occupation of Palestinian territories. The failure to trigger the agreement's human rights clause, despite the ICJ's 2004 advisory opinion on the illegality of the wall and settlements, is seen as a form of complicity.",
+      "reporting_source": "European Parliament debates, Al Jazeera",
+      "link": "https://www.aljazeera.com/opinions/2021/5/18/the-eu-must-enforce-its-human-rights-clause-with-israel"
+    },
+    {
+      "id": 6,
+      "year": "1982",
+      "assisting_country": "United States",
+      "title": "Support During the Lebanon War and Sabra and Shatila Massacre",
+      "description_of_assistance": "The Reagan administration provided crucial diplomatic support and a steady supply of arms to Israel during its invasion of Lebanon. The US vetoed UN Security Council resolutions demanding an immediate Israeli withdrawal and vetoed a resolution condemning the Sabra and Shatila massacre itself.",
+      "context_and_allegations": "The invasion led to the deaths of tens of thousands of civilians. An Israeli commission found the Israeli military indirectly responsible for the Sabra and Shatila massacre, where its Phalangist allies killed hundreds or thousands of Palestinian refugees. US support was seen as a green light for the invasion and a shield from international accountability for the atrocities committed.",
+      "reporting_source": "Declassified U.S. documents, historical accounts by Noam Chomsky and Robert Fisk",
+      "link": "https://nsarchive.gwu.edu/briefing-book/israel-palestine/2023-10-27/israel-lebanon-1982-reagan-support"
+    },
+    {
+      "id": 7,
+      "year": "Ongoing, especially 2010s",
+      "assisting_country": "United States / Germany",
+      "title": "Intelligence and Technology Sharing for Operations Against Iran",
+      "description_of_assistance": "Reports, including those from The New York Times and Der Spiegel, have detailed extensive intelligence sharing between the US, Germany, and Israel aimed at curbing Iran's nuclear program. This cooperation was linked to covert actions, including the Stuxnet cyberattack and the assassination of Iranian nuclear scientists.",
+      "context_and_allegations": "While framed as non-proliferation, these actions were part of a 'shadow war' that involved extrajudicial killings inside Iran. Critics argue that by providing intelligence and technology, Western powers were assisting in state-sponsored assassination campaigns, which are violations of international law, and escalating regional conflict under the guise of security.",
+      "reporting_source": "The New York Times, Der Spiegel",
+      "link": "https://www.nytimes.com/2012/06/08/world/middleeast/obama-ordered-wave-of-cyberattacks-against-iran.html"
+    },
+    {
+      "id": 8,
+      "year": "1994",
+      "assisting_country": "United States",
+      "title": "Clinton Administration's Role in the Hebron Mosque Massacre Aftermath",
+      "description_of_assistance": "After a Jewish settler, Baruch Goldstein, massacred 29 Palestinian worshippers at the Ibrahimi Mosque in Hebron, the Clinton administration pressured Israel to adopt a security plan that involved partitioning the mosque and imposing severe restrictions on Palestinian movement in the city's center (H2). The US continued to provide aid without sanctioning Israel for the violence.",
+      "context_and_allegations": "The security plan effectively sealed off large parts of Hebron's Old City, crippling the Palestinian economy and daily life. This was seen as a form of collective punishment. Critics argue the US response prioritized Israeli security concerns over Palestinian and justice for the victims, setting a precedent for punishing an entire population for the actions of a violent extremist.",
+      "reporting_source": "Human Rights Watch, B'Tselem",
+      "link": "https://www.btselem.org/hebron/19940225_hebron_massacre"
+    },
+    {
+      "id": 9,
+      "year": "Ongoing since 1967",
+      "assisting_country": "United States",
+      "title": "Tax-Exempt Status for Charities Funding Israeli Settlements",
+      "description_of_assistance": "The U.S. Service (IRS) grants tax-exempt 501(c)(3) status to numerous American charities that send hundreds of millions of dollars annually to fund Israeli settlements in the occupied West Bank and East Jerusalem.",
+      "context_and_allegations": "The international community, including the International Court of Justice and the UN Security Council, considers Israeli settlements to be illegal under international law. By providing a tax deduction for donations that support this enterprise, the U.S.izing the construction and expansion of settlements, which are a core component of the occupation and a war crime under the Rome Statute.",
+      "reporting_source": "The New York Times, Haaretz",
+      "link": "https://www.nytimes.com/2023/10/13/us/us-charities-israel-settlements.html"
+    },
+    {
+      "id": 10,
+      "year": "2024",
+      "assisting_country": "United States / Germany / UK",
+      "title": "Opposition to ICJ and ICC Jurisdiction",
+      "description_of_assistance": "The the UK have actively opposed the jurisdiction of the International Court of Justice (ICJ) and International Criminal Court (ICC) over alleged Israeli war crimes. The US and Germany formally submitted arguments to the ICJ opposing South Africa's genocide case, arguing the court did not have jurisdiction.",
+      "context_and_allegations": "This diplomatic and legal assistance shields Israel from accountability in the primary international venues for adjudicating genocide and war crimes. By the jurisdiction of these courts, these Western powers are accused of undermining the international legal order and providing Israel with impunity from its actions in Gaza and the West Bank.",
+      "reporting_source": "ICJ public hearings, The Guardian",
+      "link": "https://www.theguardian.com/world/2024/jan/12/us-and-uk-to-oppose-south-africas-genocide-case-against-israel-at-icj"
+    }
+  ]
+}

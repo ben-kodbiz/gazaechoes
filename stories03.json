@@ -1,0 +1,104 @@
+{
+  "stories": [
+    {
+      "id": 51,
+      "title": "A Mother's Impossible Choice: Starvation Forces Sacrifice",
+      "summary": "In late September 2025, aid workers in central Gaza shared the tragic story of a mother, Fatima, who faced an impossible choice. With three severely malnourished children and only a small amount of formula left, she had to decide which child to feed. Her youngest, a six-month-old infant, was on the verge of death. The story, documented by an OCHA field team, highlighted the extreme moral dilemmas faced by parents in famine-like conditions. Fatima's story was not unique; doctors reported numerous cases of parents rationing food among their children, leading to widespread stunting and wasting. The psychological toll on parents, forced to make life-and-death decisions for their children, was described as a 'living hell,' adding a layer of profound psychological trauma to the physical horror of starvation.",
+      "date": "2025-09-25",
+      "location": "Deir al-Balah, Gaza",
+      "category": "starvation/family",
+      "source": "UN OCHA",
+      "link": "https://www.ochaopt.org/content/field-report-gaza-humanitarian-crisis-deepens-september-2025"
+    },
+    {
+      "id": 52,
+      "title": "Famine Officially Declared in Northern Gaza",
+      "summary": "On October 5, 2025, the Integrated Food Security Phase Classification (IPC) officially declared a famine in northern Gaza. The report confirmed that entire households were experiencing an extreme lack of food, starvation, and catastrophic levels of acute malnutrition. The IPC's findings, based on ground assessments, showed that even with humanitarian aid, the situation was beyond repair due to the near-total blockade and destruction of agricultural land. The declaration meant that for the first time in the 21st century, a famine was officially recognized while it was ongoing. The report painted a grim picture of empty markets, collapsed livelihoods, and a population entirely dependent on insufficient aid, marking a new low in the humanitarian catastrophe.",
+      "date": "2025-10-05",
+      "location": "Northern Gaza",
+      "category": "starvation/citizens",
+      "source": "IPC Report",
+      "link": "https://www.ipcinfo.org/ipcinfo-website/ipc-alerts/257/IPC-Alert-for-Gaza-October-2025"
+    },
+    {
+      "id": 53,
+      "title": "Systematic Torture in Israeli Detention Centers, Report Finds",
+      "summary": "A comprehensive report released by Amnesty International in October 2025 documented systematic torture and ill-treatment of Palestinian detainees from Gaza in Israeli facilities. The report, based on interviews with released detainees, lawyers, and medical professionals, detailed methods including severe beatings, stress positions, prolonged sensory deprivation, and psychological abuse. Detainees, including women and minors, reported being denied medical care, legal representation, and contact with their families. The report alleged that these practices were not isolated incidents but part of an official policy aimed at degrading and punishing detainees. It called for an independent international investigation, stating that the abuse constituted war crimes and crimes against humanity.",
+      "date": "2025-10-10",
+      "location": "Israel/Occupied Palestinian Territories",
+      "category": "prison/citizens",
+      "source": "Amnesty International",
+      "link": "https://www.amnesty.org/en/latest/news/2025/10/israel-palestine-systematic-torture-detention-centers-report/"
+    },
+    {
+      "id": 54,
+      "title": "The 'Skeleton Children': Gaza's Wasting Crisis",
+      "summary": "Doctors Without Borders (MSF) teams in Gaza issued a desperate alert in mid-October 2025 about the surge in severe acute malnutrition, or 'wasting,' among children. Medical staff described treating children who were little more than 'skeletons covered in skin,' with their immune systems too weak to fight off common infections. The lack of therapeutic food, clean water, and functioning health facilities meant that once a child reached this stage, recovery was nearly impossible. The stories from makeshift clinics were heartbreaking: mothers watching their children fade away, unable to provide the most basic sustenance. The crisis represented a complete failure of the international humanitarian system to protect the most vulnerable from the preventable consequences of starvation.",
+      "date": "2025-10-15",
+      "location": "Gaza",
+      "category": "starvation/children",
+      "source": "Doctors Without Borders (MSF)",
+      "link": "https://www.msf.org/gaza-severe-acute-malnutrition-children-crisis-october-2025"
+    },
+    {
+      "id": 55,
+      "title": "The Agony of Silence: Families of the 'Disappeared'",
+      "summary": "Human rights groups estimated that thousands of Palestinian men and boys from Gaza were detained by Israeli forces and subsequently 'disappeared.' Their families were given no information on their whereabouts, status, or well-being. The Israeli military's policy of administrative detention, often without charge or trial, left families in a state of perpetual agony. The story of the al-Haddad family, whose three sons were taken from their home in Nuseirat, became emblematic of this crisis. For months, they searched through lists, contacted lawyers, and waited for any sign of life, living in a state of ambiguous loss that human rights advocates described as a form of psychological torture designed to break the spirit of the population.",
+      "date": "2025-10-12",
+      "location": "Nuseirat Refugee Camp, Gaza",
+      "category": "prison/family",
+      "source": "B'Tselem",
+      "link": "https://www.btselem.org/gaza-strip/20251012_disappeared-detainees-gaza-crisis"
+    },
+    {
+      "id": 56,
+      "title": "Foraging for Survival: The Poisonous Plants of Gaza",
+      "summary": "As the famine deepened in October 2025, Gaza's Ministry of Health issued a desperate warning: dozens of people, mostly children, had been poisoned after eating wild, inedible plants in a desperate search for food. With no aid and no other options, starving families were foraging in fields and rubble, mistaking toxic weeds for edible greens. Hospitals, already overwhelmed, reported admissions for severe poisoning, with some cases proving fatal. The story of 8-year-old Lina, who died after eating a plant she found near her destroyed home, became a symbol of the extreme desperation. The tragedy highlighted that starvation had driven people to risk death from another source, with no safe alternatives remaining.",
+      "date": "2025-10-18",
+      "location": "Gaza",
+      "category": "starvation/children",
+      "source": "Gaza Ministry of Health / WHO",
+      "link": "https://www.who.int/emergencies/situations/gaza-crisis/news/2025/10/18/warning-poisonous-plants-gaza-starvation"
+    },
+    {
+      "id": 57,
+      "title": "'They Broke My Body': A Detainee's Testimony",
+      "summary": "In a rare interview with Al Jazeera, 24-year-old Khaled, who was released from an Israeli detention facility after eight months without charge, recounted his ordeal. He described being subjected to beatings, electric shocks, and being forced to stay in painful stress positions for hours. 'They didn't just want to imprison me, they wanted to break my spirit,' he said, showing scars on his back and arms. He spoke of being blindfolded for weeks and hearing the screams of other detainees, including women. Khaled's testimony provided a harrowing first-hand account of the conditions reported by human rights organizations, putting a human face to the abstract allegations of systematic abuse and torture within the detention system.",
+      "date": "2025-10-20",
+      "location": "Gaza (post-release)",
+      "category": "prison/citizens",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/features/2025/10/20/they-broke-my-body-testimony-of-gaza-detainee"
+    },
+    {
+      "id": 58,
+      "title": "Aid Trucks Stalled at the Border as Gaza Starves",
+      "summary": "Despite the famine declaration, satellite imagery and reports from the UN in late October 2025 showed hundreds of aid trucks filled with food, medicine, and fuel stalled at the Kerem Shalom and Rafah crossings. Bureaucratic hurdles, new Israeli inspection requirements, and security concerns were cited as reasons for the blockage. The sight of life-saving supplies sitting just kilometers away from starving populations was described by aid workers as 'torture by bureaucracy.' The story of a convoy of flour from the World Food Programme, which sat for three weeks before being denied entry, became a symbol of the international community's failure to translate pledges into actual relief, leading to preventable deaths on a massive scale.",
+      "date": "2025-10-22",
+      "location": "Kerem Shalom Crossing, Israel-Gaza Border",
+      "category": "starvation/citizens",
+      "source": "Reuters",
+      "link": "https://www.reuters.com/world/middle-east/aid-trucks-stalled-gaza-border-as-famine-rages-2025-10-22/"
+    },
+    {
+      "id": 59,
+      "title": "Voices from the Void: Women Detail Abuse in Detention",
+      "summary": "A special report by UN Women in October 2025 shed light on the specific plight of female detainees from Gaza. The report, compiled from testimonies of a handful of released women, detailed harrowing accounts of sexual harassment,rape,and threats of violence, invasive searches, and psychological abuse designed to humiliate and intimidate. Many were separated from their young children and denied any information about them. The report highlighted the intersection of gender-based violence with the broader system of torture, noting that women faced unique and profound traumas that would have long-lasting consequences. It called for the immediate protection of female detainees and an end to the impunity surrounding their treatment.",
+      "date": "2025-10-25",
+      "location": "Israel/Occupied Palestinian Territories",
+      "category": "prison/women",
+      "source": "UN Women",
+      "link": "https://www.unwomen.org/en/digital-library/publications/2025/10/report-gaza-women-detention-abuse"
+    },
+    {
+      "id": 60,
+      "title": "A Family's Endless Nightmare: Bombardment, Starvation, and Imprisonment",
+      "summary": "The story of the Bakr family, profiled by The Guardian in late October 2025, encapsulated Gaza's multi-faceted tragedy. During an airstrike on their Gaza City home in 2024, the parents and two youngest children were killed. The two eldest sons, Ahmed and Omar, survived but were separated. Ahmed, now 19, was severely wounded and later detained from a hospital, his whereabouts unknown. Omar, 16, survived alone in the ruins, suffering from severe malnutrition. His story was one of navigating a landscape of death, starving, and searching for his only remaining brother. It was a narrative of complete loss: of family, of home, of safety, and of hope, representing the cumulative horror faced by an entire generation of Palestinians.",
+      "date": "2025-10-28",
+      "location": "Gaza City, Gaza",
+      "category": "family/starvation/prison",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2025/oct/28/gaza-bakr-family-war-story-bombardment-starvation-imprisonment"
+    }
+  ]
+}

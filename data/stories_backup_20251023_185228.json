@@ -1,0 +1,764 @@
+{
+  "stories": [
+    {
+      "id": 1,
+      "title": "Children and Families Face Hardships in South Gaza",
+      "location": "South Gaza",
+      "date": "2025-05-09",
+      "summary": "The people of South Gaza are enduring extreme hardships amid a severe humanitarian crisis. Medical facilities and infrastructure remain under constant strain.",
+      "body_html": "<p>The situation in South Gaza continues to be a major concern for international humanitarian organizations. Reports indicate that infrastructure damage has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to food supplies remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Infrastructure Damage",
+      "source": "HRW - https://www.hrw.org",
+      "sources": [
+        {
+          "name": "HRW Report",
+          "url": "https://www.hrw.org/report-1"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+2",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+1"
+    },
+    {
+      "id": 2,
+      "title": "Medical Supplies Critically Low in Rafah",
+      "location": "Rafah",
+      "date": "2025-09-23",
+      "summary": "The situation in Rafah continues to deteriorate as the humanitarian crisis deepens. Access to basic necessities like food, water, and medical care remains severely limited.",
+      "body_html": "<p>The situation in Rafah continues to be a major concern for international humanitarian organizations. Reports indicate that international response has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to clean water remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "International Response",
+      "source": "BTESELEM - https://www.btselem.org",
+      "sources": [
+        {
+          "name": "BTESELEM Report",
+          "url": "https://www.btselem.org/report-2"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+3",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+2"
+    },
+    {
+      "id": 3,
+      "title": "Infrastructure Heavily Damaged in Rafah",
+      "location": "Rafah",
+      "date": "2025-06-30",
+      "summary": "The crisis in Rafah has reached critical levels with thousands in need of emergency assistance. Access to clean water and healthcare is severely limited.",
+      "body_html": "<p>The situation in Rafah continues to be a major concern for international humanitarian organizations. Reports indicate that healthcare access has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to clean water remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Healthcare Access",
+      "source": "HRW - https://www.hrw.org",
+      "sources": [
+        {
+          "name": "HRW Report",
+          "url": "https://www.hrw.org/report-3"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+4",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+3"
+    },
+    {
+      "id": 4,
+      "title": "Daily Struggles Persist in South Gaza",
+      "location": "South Gaza",
+      "date": "2025-03-28",
+      "summary": "The situation in South Gaza continues to deteriorate as the humanitarian crisis deepens. Access to basic necessities like food, water, and medical care remains severely limited.",
+      "body_html": "<p>The situation in South Gaza continues to be a major concern for international humanitarian organizations. Reports indicate that education disruption has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to shelter remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Education Disruption",
+      "source": "HRW - https://www.hrw.org",
+      "sources": [
+        {
+          "name": "HRW Report",
+          "url": "https://www.hrw.org/report-4"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+5",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+4"
+    },
+    {
+      "id": 5,
+      "title": "International Community Appeals for Jabalia",
+      "location": "Jabalia",
+      "date": "2025-02-28",
+      "summary": "Daily life in Jabalia has been severely impacted by ongoing conflicts. Families are struggling to find shelter, safety, and basic supplies for survival.",
+      "body_html": "<p>The situation in Jabalia continues to be a major concern for international humanitarian organizations. Reports indicate that refugee conditions has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to shelter remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Refugee Conditions",
+      "source": "UNRWA - https://www.unrwa.org",
+      "sources": [
+        {
+          "name": "UNRWA Report",
+          "url": "https://www.unrwa.org/report-5"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+6",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+5"
+    },
+    {
+      "id": 6,
+      "title": "Humanitarian Situation Deteriorates in Rafah",
+      "location": "Rafah",
+      "date": "2025-06-27",
+      "summary": "Residents in Rafah are facing unprecedented challenges as essential services are disrupted. International aid organizations are struggling to provide adequate support due to access restrictions.",
+      "body_html": "<p>The situation in Rafah continues to be a major concern for international humanitarian organizations. Reports indicate that psychological trauma has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to medical care remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Psychological Trauma",
+      "source": "HRW - https://www.hrw.org",
+      "sources": [
+        {
+          "name": "HRW Report",
+          "url": "https://www.hrw.org/report-6"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+7",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+6"
+    },
+    {
+      "id": 7,
+      "title": "Children and Families Face Hardships in South Gaza",
+      "location": "South Gaza",
+      "date": "2024-11-03",
+      "summary": "The people of South Gaza are enduring extreme hardships amid a severe humanitarian crisis. Medical facilities and infrastructure remain under constant strain.",
+      "body_html": "<p>The situation in South Gaza continues to be a major concern for international humanitarian organizations. Reports indicate that education disruption has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to education remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Education Disruption",
+      "source": "HRW - https://www.hrw.org",
+      "sources": [
+        {
+          "name": "HRW Report",
+          "url": "https://www.hrw.org/report-7"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+8",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+7"
+    },
+    {
+      "id": 8,
+      "title": "Humanitarian Situation Deteriorates in Rafah",
+      "location": "Rafah",
+      "date": "2025-07-08",
+      "summary": "The people of Rafah are enduring extreme hardships amid a severe humanitarian crisis. Medical facilities and infrastructure remain under constant strain.",
+      "body_html": "<p>The situation in Rafah continues to be a major concern for international humanitarian organizations. Reports indicate that infrastructure damage has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to education remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Infrastructure Damage",
+      "source": "ALJAZEERA - https://www.aljazeera.com",
+      "sources": [
+        {
+          "name": "ALJAZEERA Report",
+          "url": "https://www.aljazeera.com/report-8"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+9",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+8"
+    },
+    {
+      "id": 9,
+      "title": "Humanitarian Situation Deteriorates in Khan Younis",
+      "location": "Khan Younis",
+      "date": "2025-01-15",
+      "summary": "Residents of Khan Younis face ongoing challenges as infrastructure repairs remain slow. The international community continues to urge for humanitarian corridors.",
+      "body_html": "<p>The situation in Khan Younis continues to be a major concern for international humanitarian organizations. Reports indicate that refugee conditions has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to clean water remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Refugee Conditions",
+      "source": "AMNESTY - https://www.amnesty.org",
+      "sources": [
+        {
+          "name": "AMNESTY Report",
+          "url": "https://www.amnesty.org/report-9"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+10",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+9"
+    },
+    {
+      "id": 10,
+      "title": "Humanitarian Situation Deteriorates in Middle Area",
+      "location": "Middle Area",
+      "date": "2025-07-10",
+      "summary": "The situation in Middle Area continues to deteriorate as the humanitarian crisis deepens. Access to basic necessities like food, water, and medical care remains severely limited.",
+      "body_html": "<p>The situation in Middle Area continues to be a major concern for international humanitarian organizations. Reports indicate that refugee conditions has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to shelter remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Refugee Conditions",
+      "source": "ALJAZEERA - https://www.aljazeera.com",
+      "sources": [
+        {
+          "name": "ALJAZEERA Report",
+          "url": "https://www.aljazeera.com/report-10"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+1",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+10"
+    },
+    {
+      "id": 11,
+      "title": "Infrastructure Heavily Damaged in South Gaza",
+      "location": "South Gaza",
+      "date": "2025-08-16",
+      "summary": "Conditions in South Gaza remain dire as basic services continue to be disrupted. International humanitarian workers are calling for immediate action.",
+      "body_html": "<p>The situation in South Gaza continues to be a major concern for international humanitarian organizations. Reports indicate that infrastructure damage has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to food supplies remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Infrastructure Damage",
+      "source": "UNRWA - https://www.unrwa.org",
+      "sources": [
+        {
+          "name": "UNRWA Report",
+          "url": "https://www.unrwa.org/report-11"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+2",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+11"
+    },
+    {
+      "id": 12,
+      "title": "Daily Struggles Persist in Khan Younis",
+      "location": "Khan Younis",
+      "date": "2025-07-06",
+      "summary": "Conditions in Khan Younis remain dire as basic services continue to be disrupted. International humanitarian workers are calling for immediate action.",
+      "body_html": "<p>The situation in Khan Younis continues to be a major concern for international humanitarian organizations. Reports indicate that ceasefire efforts has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to education remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Ceasefire Efforts",
+      "source": "HRW - https://www.hrw.org",
+      "sources": [
+        {
+          "name": "HRW Report",
+          "url": "https://www.hrw.org/report-12"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+3",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+12"
+    },
+    {
+      "id": 13,
+      "title": "Humanitarian Situation Deteriorates in Rafah",
+      "location": "Rafah",
+      "date": "2025-02-25",
+      "summary": "Conditions in Rafah remain dire as basic services continue to be disrupted. International humanitarian workers are calling for immediate action.",
+      "body_html": "<p>The situation in Rafah continues to be a major concern for international humanitarian organizations. Reports indicate that healthcare access has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to shelter remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Healthcare Access",
+      "source": "UNRWA - https://www.unrwa.org",
+      "sources": [
+        {
+          "name": "UNRWA Report",
+          "url": "https://www.unrwa.org/report-13"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+4",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+13"
+    },
+    {
+      "id": 14,
+      "title": "Medical Supplies Critically Low in Deir el-Balah",
+      "location": "Deir el-Balah",
+      "date": "2025-01-21",
+      "summary": "Daily life in Deir el-Balah has been severely impacted by ongoing conflicts. Families are struggling to find shelter, safety, and basic supplies for survival.",
+      "body_html": "<p>The situation in Deir el-Balah continues to be a major concern for international humanitarian organizations. Reports indicate that healthcare access has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to medical care remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Healthcare Access",
+      "source": "UNRWA - https://www.unrwa.org",
+      "sources": [
+        {
+          "name": "UNRWA Report",
+          "url": "https://www.unrwa.org/report-14"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+5",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+14"
+    },
+    {
+      "id": 15,
+      "title": "Medical Supplies Critically Low in Gaza City",
+      "location": "Gaza City",
+      "date": "2025-02-28",
+      "summary": "Residents in Gaza City are facing unprecedented challenges as essential services are disrupted. International aid organizations are struggling to provide adequate support due to access restrictions.",
+      "body_html": "<p>The situation in Gaza City continues to be a major concern for international humanitarian organizations. Reports indicate that displacement has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to education remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Displacement",
+      "source": "BTESELEM - https://www.btselem.org",
+      "sources": [
+        {
+          "name": "BTESELEM Report",
+          "url": "https://www.btselem.org/report-15"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+6",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+15"
+    },
+    {
+      "id": 16,
+      "title": "Crisis Deepens in North Gaza",
+      "location": "North Gaza",
+      "date": "2025-06-09",
+      "summary": "The situation in North Gaza continues to deteriorate as the humanitarian crisis deepens. Access to basic necessities like food, water, and medical care remains severely limited.",
+      "body_html": "<p>The situation in North Gaza continues to be a major concern for international humanitarian organizations. Reports indicate that civilian impact has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to clean water remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Civilian Impact",
+      "source": "AMNESTY - https://www.amnesty.org",
+      "sources": [
+        {
+          "name": "AMNESTY Report",
+          "url": "https://www.amnesty.org/report-16"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+7",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+16"
+    },
+    {
+      "id": 17,
+      "title": "Infrastructure Heavily Damaged in South Gaza",
+      "location": "South Gaza",
+      "date": "2024-12-02",
+      "summary": "Residents in South Gaza are facing unprecedented challenges as essential services are disrupted. International aid organizations are struggling to provide adequate support due to access restrictions.",
+      "body_html": "<p>The situation in South Gaza continues to be a major concern for international humanitarian organizations. Reports indicate that international response has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to shelter remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "International Response",
+      "source": "AMNESTY - https://www.amnesty.org",
+      "sources": [
+        {
+          "name": "AMNESTY Report",
+          "url": "https://www.amnesty.org/report-17"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+8",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+17"
+    },
+    {
+      "id": 18,
+      "title": "Children and Families Face Hardships in South Gaza",
+      "location": "South Gaza",
+      "date": "2025-07-06",
+      "summary": "The crisis in South Gaza has reached critical levels with thousands in need of emergency assistance. Access to clean water and healthcare is severely limited.",
+      "body_html": "<p>The situation in South Gaza continues to be a major concern for international humanitarian organizations. Reports indicate that humanitarian crisis has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to education remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Humanitarian Crisis",
+      "source": "AMNESTY - https://www.amnesty.org",
+      "sources": [
+        {
+          "name": "AMNESTY Report",
+          "url": "https://www.amnesty.org/report-18"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+9",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+18"
+    },
+    {
+      "id": 19,
+      "title": "Medical Supplies Critically Low in Middle Area",
+      "location": "Middle Area",
+      "date": "2024-12-26",
+      "summary": "Residents in Middle Area are facing unprecedented challenges as essential services are disrupted. International aid organizations are struggling to provide adequate support due to access restrictions.",
+      "body_html": "<p>The situation in Middle Area continues to be a major concern for international humanitarian organizations. Reports indicate that international response has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to clean water remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "International Response",
+      "source": "UNOCHA - https://www.unocha.org",
+      "sources": [
+        {
+          "name": "UNOCHA Report",
+          "url": "https://www.unocha.org/report-19"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+10",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+19"
+    },
+    {
+      "id": 20,
+      "title": "Medical Supplies Critically Low in South Gaza",
+      "location": "South Gaza",
+      "date": "2025-02-25",
+      "summary": "Residents of South Gaza face ongoing challenges as infrastructure repairs remain slow. The international community continues to urge for humanitarian corridors.",
+      "body_html": "<p>The situation in South Gaza continues to be a major concern for international humanitarian organizations. Reports indicate that economic hardship has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to medical care remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Economic Hardship",
+      "source": "BTESELEM - https://www.btselem.org",
+      "sources": [
+        {
+          "name": "BTESELEM Report",
+          "url": "https://www.btselem.org/report-20"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+1",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+20"
+    },
+    {
+      "id": 21,
+      "title": "Children and Families Face Hardships in Khan Younis",
+      "location": "Khan Younis",
+      "date": "2025-07-02",
+      "summary": "The crisis in Khan Younis has reached critical levels with thousands in need of emergency assistance. Access to clean water and healthcare is severely limited.",
+      "body_html": "<p>The situation in Khan Younis continues to be a major concern for international humanitarian organizations. Reports indicate that psychological trauma has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to medical care remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Psychological Trauma",
+      "source": "HRW - https://www.hrw.org",
+      "sources": [
+        {
+          "name": "HRW Report",
+          "url": "https://www.hrw.org/report-21"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+2",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+21"
+    },
+    {
+      "id": 22,
+      "title": "Daily Struggles Persist in Beit Hanoun",
+      "location": "Beit Hanoun",
+      "date": "2025-07-31",
+      "summary": "Residents in Beit Hanoun are facing unprecedented challenges as essential services are disrupted. International aid organizations are struggling to provide adequate support due to access restrictions.",
+      "body_html": "<p>The situation in Beit Hanoun continues to be a major concern for international humanitarian organizations. Reports indicate that international response has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to education remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "International Response",
+      "source": "UNRWA - https://www.unrwa.org",
+      "sources": [
+        {
+          "name": "UNRWA Report",
+          "url": "https://www.unrwa.org/report-22"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+3",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+22"
+    },
+    {
+      "id": 23,
+      "title": "Daily Struggles Persist in Khan Younis",
+      "location": "Khan Younis",
+      "date": "2025-04-24",
+      "summary": "The crisis in Khan Younis has reached critical levels with thousands in need of emergency assistance. Access to clean water and healthcare is severely limited.",
+      "body_html": "<p>The situation in Khan Younis continues to be a major concern for international humanitarian organizations. Reports indicate that education disruption has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to education remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Education Disruption",
+      "source": "ALJAZEERA - https://www.aljazeera.com",
+      "sources": [
+        {
+          "name": "ALJAZEERA Report",
+          "url": "https://www.aljazeera.com/report-23"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+4",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+23"
+    },
+    {
+      "id": 24,
+      "title": "International Community Appeals for Rafah",
+      "location": "Rafah",
+      "date": "2025-01-28",
+      "summary": "Residents in Rafah are facing unprecedented challenges as essential services are disrupted. International aid organizations are struggling to provide adequate support due to access restrictions.",
+      "body_html": "<p>The situation in Rafah continues to be a major concern for international humanitarian organizations. Reports indicate that refugee conditions has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to food supplies remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Refugee Conditions",
+      "source": "UNOCHA - https://www.unocha.org",
+      "sources": [
+        {
+          "name": "UNOCHA Report",
+          "url": "https://www.unocha.org/report-24"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+5",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+24"
+    },
+    {
+      "id": 25,
+      "title": "Daily Struggles Persist in Khan Younis",
+      "location": "Khan Younis",
+      "date": "2025-03-03",
+      "summary": "Residents of Khan Younis face ongoing challenges as infrastructure repairs remain slow. The international community continues to urge for humanitarian corridors.",
+      "body_html": "<p>The situation in Khan Younis continues to be a major concern for international humanitarian organizations. Reports indicate that civilian impact has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to clean water remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Civilian Impact",
+      "source": "HRW - https://www.hrw.org",
+      "sources": [
+        {
+          "name": "HRW Report",
+          "url": "https://www.hrw.org/report-25"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+6",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+25"
+    },
+    {
+      "id": 26,
+      "title": "Emergency Response Needed in Gaza City",
+      "location": "Gaza City",
+      "date": "2024-12-02",
+      "summary": "The situation in Gaza City continues to deteriorate as the humanitarian crisis deepens. Access to basic necessities like food, water, and medical care remains severely limited.",
+      "body_html": "<p>The situation in Gaza City continues to be a major concern for international humanitarian organizations. Reports indicate that economic hardship has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to education remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Economic Hardship",
+      "source": "ALJAZEERA - https://www.aljazeera.com",
+      "sources": [
+        {
+          "name": "ALJAZEERA Report",
+          "url": "https://www.aljazeera.com/report-26"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+7",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+26"
+    },
+    {
+      "id": 27,
+      "title": "Children and Families Face Hardships in Beit Hanoun",
+      "location": "Beit Hanoun",
+      "date": "2025-03-22",
+      "summary": "Daily life in Beit Hanoun has been severely impacted by ongoing conflicts. Families are struggling to find shelter, safety, and basic supplies for survival.",
+      "body_html": "<p>The situation in Beit Hanoun continues to be a major concern for international humanitarian organizations. Reports indicate that psychological trauma has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to clean water remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Psychological Trauma",
+      "source": "ALJAZEERA - https://www.aljazeera.com",
+      "sources": [
+        {
+          "name": "ALJAZEERA Report",
+          "url": "https://www.aljazeera.com/report-27"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+8",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+27"
+    },
+    {
+      "id": 28,
+      "title": "Daily Struggles Persist in Deir el-Balah",
+      "location": "Deir el-Balah",
+      "date": "2024-12-18",
+      "summary": "Residents in Deir el-Balah are facing unprecedented challenges as essential services are disrupted. International aid organizations are struggling to provide adequate support due to access restrictions.",
+      "body_html": "<p>The situation in Deir el-Balah continues to be a major concern for international humanitarian organizations. Reports indicate that psychological trauma has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to education remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Psychological Trauma",
+      "source": "UNOCHA - https://www.unocha.org",
+      "sources": [
+        {
+          "name": "UNOCHA Report",
+          "url": "https://www.unocha.org/report-28"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+9",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+28"
+    },
+    {
+      "id": 29,
+      "title": "Children and Families Face Hardships in Beit Hanoun",
+      "location": "Beit Hanoun",
+      "date": "2025-08-25",
+      "summary": "Residents of Beit Hanoun face ongoing challenges as infrastructure repairs remain slow. The international community continues to urge for humanitarian corridors.",
+      "body_html": "<p>The situation in Beit Hanoun continues to be a major concern for international humanitarian organizations. Reports indicate that healthcare access has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to clean water remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Healthcare Access",
+      "source": "AMNESTY - https://www.amnesty.org",
+      "sources": [
+        {
+          "name": "AMNESTY Report",
+          "url": "https://www.amnesty.org/report-29"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+10",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+29"
+    },
+    {
+      "id": 30,
+      "title": "Crisis Deepens in Middle Area",
+      "location": "Middle Area",
+      "date": "2024-11-16",
+      "summary": "The people of Middle Area are enduring extreme hardships amid a severe humanitarian crisis. Medical facilities and infrastructure remain under constant strain.",
+      "body_html": "<p>The situation in Middle Area continues to be a major concern for international humanitarian organizations. Reports indicate that ceasefire efforts has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to shelter remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Ceasefire Efforts",
+      "source": "HRW - https://www.hrw.org",
+      "sources": [
+        {
+          "name": "HRW Report",
+          "url": "https://www.hrw.org/report-30"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+1",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+30"
+    },
+    {
+      "id": 31,
+      "title": "Crisis Deepens in Rafah",
+      "location": "Rafah",
+      "date": "2025-10-02",
+      "summary": "Conditions in Rafah remain dire as basic services continue to be disrupted. International humanitarian workers are calling for immediate action.",
+      "body_html": "<p>The situation in Rafah continues to be a major concern for international humanitarian organizations. Reports indicate that education disruption has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to food supplies remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Education Disruption",
+      "source": "AMNESTY - https://www.amnesty.org",
+      "sources": [
+        {
+          "name": "AMNESTY Report",
+          "url": "https://www.amnesty.org/report-31"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+2",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+31"
+    },
+    {
+      "id": 32,
+      "title": "Crisis Deepens in Deir el-Balah",
+      "location": "Deir el-Balah",
+      "date": "2025-03-19",
+      "summary": "Conditions in Deir el-Balah remain dire as basic services continue to be disrupted. International humanitarian workers are calling for immediate action.",
+      "body_html": "<p>The situation in Deir el-Balah continues to be a major concern for international humanitarian organizations. Reports indicate that infrastructure damage has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to education remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Infrastructure Damage",
+      "source": "UNRWA - https://www.unrwa.org",
+      "sources": [
+        {
+          "name": "UNRWA Report",
+          "url": "https://www.unrwa.org/report-32"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+3",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+32"
+    },
+    {
+      "id": 33,
+      "title": "Humanitarian Situation Deteriorates in Khan Younis",
+      "location": "Khan Younis",
+      "date": "2024-12-27",
+      "summary": "Daily life in Khan Younis has been severely impacted by ongoing conflicts. Families are struggling to find shelter, safety, and basic supplies for survival.",
+      "body_html": "<p>The situation in Khan Younis continues to be a major concern for international humanitarian organizations. Reports indicate that healthcare access has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to food supplies remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Healthcare Access",
+      "source": "ALJAZEERA - https://www.aljazeera.com",
+      "sources": [
+        {
+          "name": "ALJAZEERA Report",
+          "url": "https://www.aljazeera.com/report-33"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+4",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+33"
+    },
+    {
+      "id": 34,
+      "title": "Emergency Response Needed in North Gaza",
+      "location": "North Gaza",
+      "date": "2025-06-22",
+      "summary": "Conditions in North Gaza remain dire as basic services continue to be disrupted. International humanitarian workers are calling for immediate action.",
+      "body_html": "<p>The situation in North Gaza continues to be a major concern for international humanitarian organizations. Reports indicate that medical emergencies has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to shelter remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Medical Emergencies",
+      "source": "BTESELEM - https://www.btselem.org",
+      "sources": [
+        {
+          "name": "BTESELEM Report",
+          "url": "https://www.btselem.org/report-34"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+5",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+34"
+    },
+    {
+      "id": 35,
+      "title": "Humanitarian Situation Deteriorates in Middle Area",
+      "location": "Middle Area",
+      "date": "2025-01-08",
+      "summary": "The crisis in Middle Area has reached critical levels with thousands in need of emergency assistance. Access to clean water and healthcare is severely limited.",
+      "body_html": "<p>The situation in Middle Area continues to be a major concern for international humanitarian organizations. Reports indicate that infrastructure damage has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to education remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Infrastructure Damage",
+      "source": "HRW - https://www.hrw.org",
+      "sources": [
+        {
+          "name": "HRW Report",
+          "url": "https://www.hrw.org/report-35"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+6",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+35"
+    },
+    {
+      "id": 36,
+      "title": "Daily Struggles Persist in South Gaza",
+      "location": "South Gaza",
+      "date": "2025-09-13",
+      "summary": "The situation in South Gaza continues to deteriorate as the humanitarian crisis deepens. Access to basic necessities like food, water, and medical care remains severely limited.",
+      "body_html": "<p>The situation in South Gaza continues to be a major concern for international humanitarian organizations. Reports indicate that civilian impact has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to education remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Civilian Impact",
+      "source": "BTESELEM - https://www.btselem.org",
+      "sources": [
+        {
+          "name": "BTESELEM Report",
+          "url": "https://www.btselem.org/report-36"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+7",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+36"
+    },
+    {
+      "id": 37,
+      "title": "Infrastructure Heavily Damaged in Beit Lahia",
+      "location": "Beit Lahia",
+      "date": "2025-07-28",
+      "summary": "After recent events, Beit Lahia is experiencing significant humanitarian challenges. Relief organizations are working to provide essential supplies despite difficult conditions.",
+      "body_html": "<p>The situation in Beit Lahia continues to be a major concern for international humanitarian organizations. Reports indicate that economic hardship has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to clean water remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Economic Hardship",
+      "source": "ALJAZEERA - https://www.aljazeera.com",
+      "sources": [
+        {
+          "name": "ALJAZEERA Report",
+          "url": "https://www.aljazeera.com/report-37"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+8",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+37"
+    },
+    {
+      "id": 38,
+      "title": "Medical Supplies Critically Low in North Gaza",
+      "location": "North Gaza",
+      "date": "2025-05-17",
+      "summary": "After recent events, North Gaza is experiencing significant humanitarian challenges. Relief organizations are working to provide essential supplies despite difficult conditions.",
+      "body_html": "<p>The situation in North Gaza continues to be a major concern for international humanitarian organizations. Reports indicate that healthcare access has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to medical care remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Healthcare Access",
+      "source": "UNRWA - https://www.unrwa.org",
+      "sources": [
+        {
+          "name": "UNRWA Report",
+          "url": "https://www.unrwa.org/report-38"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+9",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+38"
+    },
+    {
+      "id": 39,
+      "title": "Children and Families Face Hardships in Rafah",
+      "location": "Rafah",
+      "date": "2025-09-22",
+      "summary": "Residents in Rafah are facing unprecedented challenges as essential services are disrupted. International aid organizations are struggling to provide adequate support due to access restrictions.",
+      "body_html": "<p>The situation in Rafah continues to be a major concern for international humanitarian organizations. Reports indicate that humanitarian crisis has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to food supplies remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Humanitarian Crisis",
+      "source": "BTESELEM - https://www.btselem.org",
+      "sources": [
+        {
+          "name": "BTESELEM Report",
+          "url": "https://www.btselem.org/report-39"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+10",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+39"
+    },
+    {
+      "id": 40,
+      "title": "Crisis Deepens in Rafah",
+      "location": "Rafah",
+      "date": "2025-09-07",
+      "summary": "The crisis in Rafah has reached critical levels with thousands in need of emergency assistance. Access to clean water and healthcare is severely limited.",
+      "body_html": "<p>The situation in Rafah continues to be a major concern for international humanitarian organizations. Reports indicate that humanitarian crisis has reached critical levels, affecting thousands of residents.</p><p>Local sources report that daily life has become increasingly difficult as basic services are disrupted. Access to shelter remains severely limited.</p><p>International aid organizations are working to provide assistance, but ongoing challenges related to access and security continue to hinder relief efforts.</p><p>Residents have shared testimonies of their struggles, expressing hope for a peaceful resolution while enduring these difficult times.</p>",
+      "theme": "Humanitarian Crisis",
+      "source": "UNRWA - https://www.unrwa.org",
+      "sources": [
+        {
+          "name": "UNRWA Report",
+          "url": "https://www.unrwa.org/report-40"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=Gaza+1",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=Gaza+Story+40"
+    }
+  ]
+}

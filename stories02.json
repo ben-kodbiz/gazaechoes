@@ -1,0 +1,107 @@
+
+
+
+{
+  "stories": [
+    {
+      "id": 41,
+      "title": "Healthcare in Collapse: Mothers and Newborns Face Death",
+      "summary": "By 2025, Gaza's healthcare system was in a state of total collapse, with catastrophic consequences for women and infants. With only a handful of hospitals partially functional and a severe lack of medical supplies, pregnant women faced life-threatening deliveries. Stories emerged of mothers dying during childbirth from complications that would normally be treatable, and newborns perishing due to a lack of incubators, oxygen, or basic antibiotics. The UN reported that women were forced to give birth in shelters, streets, and overcrowded tents, often without any medical assistance. This reality turned a moment of joy into one of terror and loss, underscoring the war's devastating impact on the most fundamental aspects of life.",
+      "date": "2025-06-01",
+      "location": "Gaza",
+      "category": "women/children",
+      "source": "UN Women / Al Jazeera",
+      "link": "https://www.unwomen.org/en/news-stories/feature-story/2025/09/what-it-means-to-be-a-woman-in-gaza-today"
+    },
+    {
+      "id": 42,
+      "title": "A Lost Generation: Gaza's Children Deprived of Education",
+      "summary": "UNICEF reports in 2025 highlighted a staggering educational crisis in Gaza, where nearly all school-age children had missed out on over two years of schooling. Schools were either destroyed, turned into shelters for displaced families, or used for military purposes. The loss of education was described as creating a 'lost generation,' deprived not only of safety but also of their future prospects. Children, once filled with academic ambitions, were now focused on survival. The long-term psychological and developmental impact of this educational void was immense, leaving hundreds of thousands of children without the tools to rebuild their society and perpetuating a cycle of poverty and trauma.",
+      "date": "2025-05-31",
+      "location": "Gaza",
+      "category": "children",
+      "source": "UNICEF",
+      "link": "https://www.unicef.org/media/172211/file/State-of-Palestine-Humanitarian-SitRep-31-May-2025.pdf.pdf"
+    },
+    {
+      "id": 43,
+      "title": "The Last Witnesses: Gaza's Journalists Document the End",
+      "summary": "Palestinian journalists in Gaza became the last witnesses to a society's unraveling. Working under constant threat of airstrikes, displacement, and communication blackouts, reporters like Shaimaa Eid risked everything to document the war's atrocities. Their work was not just reporting; it was an act of historical preservation. They captured stories of families wiped out, children buried in rubble, and the slow death of hope. These journalists, many of whom lost their own families and homes, felt a profound duty to ensure the world saw the human cost of the conflict, knowing that if they failed to record it, the suffering of their people might be denied or forgotten.",
+      "date": "2025-07-07",
+      "location": "Gaza",
+      "category": "citizens",
+      "source": "Prism Reports / Al Jazeera Institute",
+      "link": "https://prismreports.org/2025/07/07/photojournalist-fight-to-expose-gaza-wounds"
+    },
+    {
+      "id": 44,
+      "title": "The Agony of the Unknown: Families Search for Missing Loved Ones",
+      "summary": "For thousands of families in Gaza, the war did not bring closure but an agonizing wait. With over 10,000 people reported missing, many feared buried under the rubble of destroyed homes, relatives clung to a sliver of hope. They wandered through ruins, calling out names, and checked morgues and hospitals daily. The inability to perform a proper burial or even confirm a death created a unique form of psychological torment. This 'ambiguous loss' paralyzed families, preventing them from grieving and moving forward. Their story was a testament to the war's cruel legacy, where even in death, there was no peace for the living or the dead.",
+      "date": "2025-09-01",
+      "location": "Gaza",
+      "category": "families",
+      "source": "Turkey Today",
+      "link": "https://www.turkiyetoday.com/region/endless-suffering-in-numbers-nearly-16500-children-killed-in-gaza-since-october-7-61738"
+    },
+    {
+      "id": 45,
+      "title": "Safe Zones of Death: Families Targeted in Supposed Sanctuaries",
+      "summary": "Throughout the war, the Israeli military designated areas like Al-Mawasi as 'safe zones,' urging civilians to flee there. However, these areas were repeatedly hit by airstrikes, leading to mass casualties. In January 2025, UNICEF reported that children were killed in an attack on Al-Mawasi. Families who had heeded the evacuation orders, believing they were finding refuge, instead found death. These incidents shattered any remaining trust in the concept of safe zones and left civilians with the horrifying realization that nowhere in Gaza was truly safe. The tragedy was compounded by the betrayal of seeking sanctuary only to find it was a trap.",
+      "date": "2025-01-08",
+      "location": "Al-Mawasi, Gaza",
+      "category": "families/children",
+      "source": "UNICEF",
+      "link": "https://www.unicef.org/press-releases/new-year-brings-little-new-hope-children-gaza-least-74-children-reportedly-killed"
+    },
+    {
+      "id": 46,
+      "title": "Thirst and Disease: The Slow Death of Gaza's Water Supply",
+      "summary": "By 2025, the destruction of Gaza's water and sanitation infrastructure had created a public health catastrophe. OCHA reports detailed how families were forced to drink contaminated water, leading to a surge in diseases like cholera and dysentery, particularly among children. The story of a mother walking for hours only to find a polluted well became common. Hospitals, overwhelmed with trauma cases, could not cope with the spread of preventable illnesses. This slow, creeping death from thirst and disease was a grim counterpoint to the violence of the airstrikes, representing a different but equally lethal form of warfare that targeted the population's basic ability to survive.",
+      "date": "2025-09-17",
+      "location": "Gaza",
+      "category": "citizens/children",
+      "source": "UN OCHA",
+      "link": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-17-september-2025"
+    },
+    {
+      "id": 47,
+      "title": "The Price of a Bag of Flour: Starvation as a Weapon of War",
+      "summary": "The Israeli-imposed near-total blockade led to extreme food shortages, pushing Gaza's population to the brink of famine. The tragic stampede at the GHF aid centre in May 2025 was a direct result of this policy. Families recounted going days without food and resorting to eating animal feed or wild plants. The story of a father trading his last possessions for a can of beans, or a mother giving her portion of food to her children while she starved, illustrated the profound desperation. International bodies accused Israel of using starvation as a weapon of war, as the humanitarian aid allowed in was a fraction of what was needed to sustain the population.",
+      "date": "2025-05-01",
+      "location": "Gaza",
+      "category": "families",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2025/7/17/suffocation-stampede-death-tragedy-at-gazas-aid-centre"
+    },
+    {
+      "id": 48,
+      "title": "The Erasure of Memory: Family Histories Turned to Dust",
+      "summary": "Beyond the loss of life, the war systematically erased the tangible history of Palestinian families. In a CNN report, families spoke of losing photo albums, personal documents, land deeds, and heirlooms passed down through generations in the airstrikes. These objects were the last physical links to their past, their identity, and their heritage. A family photo, once a symbol of joy and continuity, became a painful relic of a world that no longer existed. This cultural annihilation meant that even for the survivors, a piece of their identity had been obliterated, making it harder to remember and pass on the story of who they were.",
+      "date": "2025-10-08",
+      "location": "Gaza",
+      "category": "families",
+      "source": "CNN",
+      "link": "https://www.cnn.com/2025/10/08/middleeast/gaza-palestinians-photos-before-after-war-intl-cmd"
+    },
+    {
+      "id": 49,
+      "title": "The Unending Displacement: A Family's Journey Through Hell",
+      "summary": "The story of one family from northern Gaza became emblematic of the repeated displacements. They first fled their home in Beit Lahia to Gaza City, then to Khan Younis, and finally to the tent city in Rafah, only to be told to move again. With each move, they lost more belongings and family members. Their journey was a cycle of terror, loss, and exhaustion, living in makeshift shelters with no water, electricity, or safety. This experience was shared by the vast majority of Gaza's population, who were not just displaced once but multiple times, trapped in a shrinking strip of land with no escape from the violence.",
+      "date": "2025-08-01",
+      "location": "Gaza",
+      "category": "families",
+      "source": "Declassified UK",
+      "link": "https://www.declassifieduk.org/my-body-is-in-al-mawasi-but-my-heart-is-left-behind-in-northern-gaza"
+    },
+    {
+      "id": 50,
+      "title": "The Silent Victims: Gaza's Disabled Abandoned in Crisis",
+      "summary": "Amid the wider catastrophe, Gaza's disabled population faced a particularly dire fate. People with mobility issues were unable to flee when evacuation orders were issued. Those who survived strikes found themselves in rubble without wheelchairs or assistive devices. The lack of electricity rendered hearing aids and ventilators useless. Families with disabled children spoke of the impossibility of caring for them in crowded, unsanitary shelters without specialized medical support. These individuals, already marginalized, became the most invisible and vulnerable victims of the war, abandoned by a system that had completely collapsed and unable to access the very limited aid that was available.",
+      "date": "2025-04-01",
+      "location": "Gaza",
+      "category": "citizens/children",
+      "source": "UN OCHA / Human Rights Watch",
+      "link": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-1-october-2025"
+    }
+  ]
+}

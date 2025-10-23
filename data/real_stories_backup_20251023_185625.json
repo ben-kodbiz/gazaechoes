@@ -1,0 +1,42 @@
+{
+  "stories": [
+    {
+      "id": 1,
+      "title": "UN Humanitarian Coordinator Calls for Immediate Gaza Aid",
+      "location": "Gaza Strip",
+      "date": "2025-10-23",
+      "summary": "The UN humanitarian coordinator for the Middle East called for immediate aid to Gaza amid deteriorating conditions.",
+      "body_html": "<p>The UN humanitarian coordinator for the Middle East emphasized the urgent need for humanitarian assistance to Gaza. The situation on the ground continues to deteriorate with limited access for aid organizations.</p>",
+      "theme": "Humanitarian Crisis",
+      "source": "UN OCHA - https://www.unocha.org",
+      "sources": [
+        {
+          "name": "UN OCHA Report",
+          "url": "https://www.unocha.org"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/3a86ff/white?text=UN+1",
+      "image": "https://placehold.co/800x450/3a86ff/white?text=UN+Story+1"
+    },
+    {
+      "id": 2,
+      "title": "Red Cross Appeals for Gaza Medical Supplies",
+      "location": "Gaza Strip",
+      "date": "2025-10-23",
+      "summary": "International Red Cross appeals for urgent medical supplies to be delivered to Gaza hospitals.",
+      "body_html": "<p>The International Red Cross has issued an urgent appeal for medical supplies to be delivered to hospitals in Gaza that are facing severe shortages. Medical professionals report critical gaps in essential equipment and medications.</p>",
+      "theme": "Medical Emergency",
+      "source": "Red Cross - https://www.icrc.org",
+      "sources": [
+        {
+          "name": "Red Cross Appeal",
+          "url": "https://www.icrc.org"
+        }
+      ],
+      "verified": true,
+      "thumbnail": "https://placehold.co/400x225/ff6b6b/white?text=RC+2",
+      "image": "https://placehold.co/800x450/ff6b6b/white?text=RC+Story+2"
+    }
+  ]
+}

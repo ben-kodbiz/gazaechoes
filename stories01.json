@@ -1,0 +1,404 @@
+{
+  "stories": [
+    {
+      "id": 1,
+      "title": "Family of 11 Killed in Deadliest Ceasefire Violation",
+      "summary": "Israeli forces killed 11 members of a Palestinian family in Gaza on October 18, 2025, marking the deadliest single violation of the fragile ceasefire since it took effect eight days prior. The attack targeted a residential area, resulting in multiple civilian casualties, including women and children. The incident drew international condemnation and raised concerns about the sustainability of the truce. Local sources reported that the family was asleep when the strike occurred, leaving no survivors. The Israeli military stated they were investigating the incident but provided no immediate explanation for the attack on the civilian home.",
+      "date": "2025-10-18",
+      "location": "Gaza",
+      "category": "family",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2025/10/18/israel-kills-11-palestinian-family-members-in-gazas-deadliest-truce-breach"
+    },
+    {
+      "id": 2,
+      "title": "Abu Naser Family Loses 132 Members in Single Strike",
+      "summary": "On October 29, 2024, an Israeli strike on an apartment building in Beit Lahia killed 132 members of the Abu Naser family, one of the deadliest attacks of the war. Survivors described how over 200 family members were sheltering in the five-story building when it was hit. Waseem Abu Naser, a survivor, recounted hearing his son suffocating under rubble before being rescued. The Israeli military claimed it targeted an 'enemy spotter' on the roof but provided no evidence. The attack wiped out generations of the family, including shoemakers, electricians, students, and young children.",
+      "date": "2024-10-29",
+      "location": "Beit Lahia, Gaza",
+      "category": "family",
+      "source": "NPR",
+      "link": "https://apps.npr.org/gaza-building-israel-strike-casualties"
+    },
+    {
+      "id": 3,
+      "title": "Al-Agha Family Devastated by Airstrike",
+      "summary": "More than 100 members of the al-Agha family were killed in Gaza since October 7, 2023, including Mohanad al-Agha, his wife, two toddler daughters, parents, and four brothers in an Israeli airstrike on October 11, 2023. The family home in western Khan Younis was destroyed, leaving few survivors. The attack exemplified the pattern of multi-generational Palestinian families being wiped out in single strikes. Relatives described the horror of finding bodies buried under rubble and the irreversible loss to their community.",
+      "date": "2023-10-11",
+      "location": "Khan Younis, Gaza",
+      "category": "family",
+      "source": "Associated Press",
+      "link": "https://apnews.com/article/gaza-palestinians-families-israel-war-deaths-a9f8bcfe402c17f1f78903eae67b7a7d"
+    },
+    {
+      "id": 4,
+      "title": "Ahmed al-Naouq Loses 21 Family Members in Airstrike",
+      "summary": "Ahmed al-Naouq, a Palestinian living in the UK, lost 21 family members in an Israeli airstrike on their home in Deir al-Balah on October 22, 2023. The attack killed his father, three sisters, two brothers, and 14 of their children. Ahmed had taken a family selfie four years earlier, capturing joyful moments under olive trees; most children in the photo were now dead. The family had gathered seeking safety after previous airstrikes, unaware their home would be targeted. The incident highlighted the indiscriminate nature of the attacks on civilian areas.",
+      "date": "2023-10-22",
+      "location": "Deir al-Balah, Gaza",
+      "category": "family",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/world-67273969"
+    },
+    {
+      "id": 5,
+      "title": "UN Reports Nearly 70% of Gaza Dead Are Women and Children",
+      "summary": "A UN report released on November 8, 2024, revealed that nearly 70% of verified fatalities in Gaza were women and children. The UN Human Rights Office verified 8,119 deaths between November 2023 and April 2024, including 3,588 children and 2,036 women. The youngest victim was a day-old boy, and the oldest was a 97-year-old woman. The report condemned systematic violations of international law and highlighted the disproportionate impact on civilians. The data underscored the human cost of the conflict, with families bearing the brunt of the violence.",
+      "date": "2024-11-08",
+      "location": "Gaza",
+      "category": "women/children",
+      "source": "Reuters",
+      "link": "https://www.reuters.com/world/middle-east/nearly-70-gaza-war-dead-women-children-un-rights-office-says-2024-11-08"
+    },
+    {
+      "id": 6,
+      "title": "Tragedy at Gaza Aid Centre: Stampede Kills Dozens",
+      "summary": "In May 2025, a tragedy unfolded at a Gaza aid centre operated by the GHF, where suffocation and stampedes led to multiple deaths. Palestinians described chaos and extreme hunger driving them to risk their lives for humanitarian aid. The incident occurred amid an Israeli-imposed near-total blockade, exacerbating the humanitarian crisis. Survivors recounted the desperation of families, including women and children, crushed in the chaos. The event highlighted the catastrophic conditions in Gaza, where civilians face starvation and violence while seeking basic necessities.",
+      "date": "2025-05-01",
+      "location": "Gaza",
+      "category": "citizens",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2025/7/17/suffocation-stampede-death-tragedy-at-gazas-aid-centre"
+    },
+    {
+      "id": 7,
+      "title": "74 Children Killed in First Week of 2025",
+      "summary": "In the first seven days of 2025, at least 74 children were reportedly killed in relentless violence across Gaza. Mass casualty events occurred in Gaza City, Khan Younis, and Al Mawasi, a designated 'safe zone'. Attacks targeted residential areas and shelters, leaving families devastated. UNICEF condemned the violence, emphasizing that children bore no responsibility for the conflict yet suffered its worst consequences. The incidents underscored the ongoing failure to protect civilians, particularly the most vulnerable, in the war-torn region.",
+      "date": "2025-01-08",
+      "location": "Gaza",
+      "category": "children",
+      "source": "UNICEF",
+      "link": "https://www.unicef.org/press-releases/new-year-brings-little-new-hope-children-gaza-least-74-children-reportedly-killed"
+    },
+    {
+      "id": 8,
+      "title": "Gaza's Sole Survivors: Children Orphaned by War",
+      "summary": "By April 2025, over 2,180 families in Gaza had been wiped out, leaving many children as sole survivors. According to Gaza's government media office, 18,000 children and 12,400 women were killed since the war began. These orphaned children faced immense psychological trauma and uncertain futures. Stories emerged of children losing parents, siblings, and extended family in single attacks, forcing them to navigate the devastation alone. The term 'war orphans' became common as the conflict reshaped Gaza's social fabric.",
+      "date": "2025-04-28",
+      "location": "Gaza",
+      "category": "children",
+      "source": "The National",
+      "link": "https://www.thenationalnews.com/news/mena/2025/04/29/gazas-sole-survivors-face-lives-marked-by-tragedy-and-trauma"
+    },
+    {
+      "id": 9,
+      "title": "Juha Family Massacre: 90 Civilians Killed",
+      "summary": "On December 6, 2023, Israeli forces bombed the Juha family home in Gaza, killing at least 90 civilians, including 71 women and children. The Euro-Mediterranean Human Rights Monitor documented the massacre, highlighting the intentional targeting of a residential area. Survivors described the horror of the attack, which left no time for escape. The incident was part of a broader pattern of airstrikes on family homes, resulting in mass casualties. The international community called for accountability, but no action was taken.",
+      "date": "2023-12-06",
+      "location": "Gaza",
+      "category": "family",
+      "source": "Safa News",
+      "link": "https://en.safa.news/post/3637/Horrific-Details-Emerge-of-Gaza-Massacre-The-Tragedy-of-the-Juha-Family"
+    },
+    {
+      "id": 10,
+      "title": "20,000 Children Killed in 23 Months of War",
+      "summary": "By September 2025, Save the Children reported that at least 20,000 Palestinian children had been killed in Gaza over nearly 23 months of war, averaging one child death every hour. The organization condemned the staggering loss, emphasizing that children were not targets. The report highlighted the long-term impact on Gaza's youth, including trauma, displacement, and loss of education. The international community was urged to prioritize the protection of children and uphold international humanitarian law.",
+      "date": "2025-09-06",
+      "location": "Gaza",
+      "category": "children",
+      "source": "Save the Children",
+      "link": "https://www.savethechildren.net/news/gaza-20000-children-killed-23-months-war-more-one-child-killed-every-hour"
+    },
+    {
+      "id": 11,
+      "title": "Pregnant Woman and Unborn Baby Killed in Gaza City",
+      "summary": "On September 1, 2025, Israeli forces killed a pregnant woman and her unborn baby near the Shati refugee camp during an assault on Gaza City. The attack targeted civilian areas, resulting in multiple casualties. The incident highlighted the vulnerability of pregnant women in conflict zones, where access to medical care is severely limited. Local health facilities struggled to respond due to ongoing attacks and shortages. The tragedy drew attention to the disproportionate impact on women and infants in the war.",
+      "date": "2025-09-01",
+      "location": "Gaza City",
+      "category": "women",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2025/9/1/israeli-forces-kill-pregnant-woman-and-unborn-baby-in-gaza-city-assault"
+    },
+    {
+      "id": 12,
+      "title": "Women's Organization in Gaza Hit by Airstrike",
+      "summary": "In September 2025, UN Women's partner organization, the Association for Women and Child Protection (AISHA), was hit by an Israeli airstrike in Gaza. The attack damaged critical infrastructure used to support women and children, including shelters and counseling services. The incident underscored the targeting of civil society organizations providing essential aid. UN Women condemned the attack, calling for the protection of humanitarian workers and facilities. The strike disrupted services for vulnerable populations amid the escalating crisis.",
+      "date": "2025-09-01",
+      "location": "Gaza",
+      "category": "women",
+      "source": "UN Women",
+      "link": "https://www.unwomen.org/en/news-stories/feature-story/2025/09/what-it-means-to-be-a-woman-in-gaza-today"
+    },
+    {
+      "id": 13,
+      "title": "Washington Publishes Names of 18,500 Killed Children",
+      "summary": "In a powerful act of memorialization, The Washington Post published the names and ages of 18,500 Palestinian children reportedly killed in Gaza since October 2023. The list, released nearly two years into the conflict, served as a stark reminder of the human cost, moving beyond statistics to individual lives lost. Each name represented a story of potential extinguished, from infants to teenagers. The project aimed to personalize the immense tragedy and honor the young victims, ensuring they were not forgotten as mere numbers. It highlighted the scale of loss suffered by families and the profound impact on Gaza's future generation.",
+      "date": "2025-08-01",
+      "location": "Gaza",
+      "category": "children",
+      "source": "Times of Israel",
+      "link": "https://www.timesofisrael.com/liveblog_entry/washington-post-lists-names-of-18500-palestinian-children-said-killed-in-gaza-war"
+    },
+    {
+      "id": 14,
+      "title": "One Woman Killed Every Hour in Gaza, UN Reports",
+      "summary": "A report from UN Women in May 2025 revealed a horrifying statistic: an estimated one woman was killed every two hours in Gaza by Israeli forces. The figure, based on analysis in The Lancet suggesting fatalities were underreported by 41%, painted a grim picture of the war's gendered impact. Women, including mothers, daughters, and caregivers, were lost at a staggering rate, deepening the crisis for surviving family members. The report highlighted the dual threats women faced: violence from the conflict and the collapse of societal structures, leaving them increasingly vulnerable and without protection.",
+      "date": "2025-05-21",
+      "location": "Gaza",
+      "category": "women",
+      "source": "UN Women via Press TV",
+      "link": "https://www.globalsecurity.org/military/library/news/2025/05/mil-250521-presstv03.htm"
+    },
+    {
+      "id": 15,
+      "title": "UNICEF: 64,000 Children Killed or Maimed in Two Years",
+      "summary": "On October 8, 2025, UNICEF reported that a staggering 64,000 children had been reportedly killed or maimed in Gaza over two years of war. The agency's statement marked a devastating milestone, describing the conflict as 'an affront to our shared humanity.' The figure encompassed those lost to airstrikes, ground operations, and unexploded ordnance, as well as those suffering life-altering injuries. The report emphasized the psychological trauma inflicted on an entire generation, who have known only conflict, displacement, and loss, calling for an immediate ceasefire to protect the remaining children.",
+      "date": "2025-10-08",
+      "location": "Gaza",
+      "category": "children",
+      "source": "UNICEF",
+      "link": "https://www.unicef.org/press-releases/two-years-hellish-war-have-devastated-gazas-children"
+    },
+    {
+      "id": 16,
+      "title": "A 'Lost Generation': 20,000 Children Killed in Gaza",
+      "summary": "By September 2025, reports confirmed that at least 20,000 children had been killed in Gaza, amounting to nearly a third of all Palestinian deaths in the war. Save the Children and other agencies described the situation as the creation of a 'lost generation.' These children, who dreamed of becoming doctors, teachers, and artists, had their lives cut short. The survivors faced profound trauma, displacement, and a lack of education. The international community was urged to act, warning that the long-term consequences of losing an entire generation of children would be catastrophic for Gaza's future.",
+      "date": "2025-09-01",
+      "location": "Gaza",
+      "category": "children",
+      "source": "CBS News",
+      "link": "https://www.cbsnews.com/news/gaza-israel-hamas-war-children-deaths-orphans-trauma"
+    },
+    {
+      "id": 17,
+      "title": "Rescuer Digs Through Rubble to Save Family",
+      "summary": "During the October 29, 2024, strike that killed 132 members of the Abu Naser family, 27-year-old Mohammed Nabil Abu Naser became a hero. Sheltering nearby, he rushed to the collapsed building after the attack and began digging through the rubble with his bare hands. He heard his cousin Waseem's son crying for help and worked tirelessly to rescue them. His actions saved a few lives amidst unimaginable loss. Mohammed's story highlighted the bravery and humanity of ordinary Palestinians, who risked their own lives to save others in the midst of devastation, embodying resilience in the face of horror.",
+      "date": "2024-10-29",
+      "location": "Beit Lahia, Gaza",
+      "category": "citizens",
+      "source": "NPR",
+      "link": "https://apps.npr.org/gaza-building-israel-strike-casualties"
+    },
+    {
+      "id": 18,
+      "title": "Orphaned Children Face Lives Marked by Tragedy",
+      "summary": "By April 2025, Gaza's government media office reported that over 2,180 families had been completely wiped out, leaving thousands of children as sole survivors. These children, often referred to as 'war orphans,' faced immense psychological trauma and an uncertain future. Many were taken in by distant relatives or strangers, struggling with grief and the loss of their entire world. Aid organizations warned of a mental health crisis, as these children coped with PTSD, depression, and anxiety without adequate support, their childhoods stolen by the relentless violence.",
+      "date": "2025-04-29",
+      "location": "Gaza",
+      "category": "children",
+      "source": "The National News",
+      "link": "https://www.thenationalnews.com/news/mena/2025/04/29/gazas-sole-survivors-face-lives-marked-by-tragedy-and-trauma"
+    },
+    {
+      "id": 19,
+      "title": "Mother's Desperate Hope Ends in Stampede Tragedy",
+      "summary": "During the tragic aid distribution stampede in May 2025, a mother, who had walked for hours with her three starving children, met a horrific end. Eyewitnesses described her clutching her children as the crowd surged, ultimately being trampled in the chaos. Her story was one of countless similar tales of desperation, where civilians, driven to the brink by starvation and a near-total blockade, risked their lives for a bag of flour. The incident underscored the extreme measures families were forced to take to survive, only to find death in their search for life-sustaining aid.",
+      "date": "2025-05-01",
+      "location": "Gaza",
+      "category": "women/children",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2025/7/17/suffocation-stampede-death-tragedy-at-gazas-aid-centre"
+    },
+    {
+      "id": 20,
+      "title": "16,500 Children Killed: A Stolen Future",
+      "summary": "By October 2024, Gaza's Ministry of Health reported that nearly 16,500 children had been killed since the start of the war. This staggering number represented not just a loss of life but a stolen future for the region. Each child was a student, a sibling, a dreamer with potential. Schools lay in ruins, and playgrounds had become graveyards. The statistic painted a picture of a society where the sounds of children playing were replaced by silence and sorrow, leaving a permanent scar on the collective memory of the Palestinian people and raising fears of a generation lost to conflict.",
+      "date": "2024-10-07",
+      "location": "Gaza",
+      "category": "children",
+      "source": "Turkey Today",
+      "link": "https://www.turkiyetoday.com/region/endless-suffering-in-numbers-nearly-16500-children-killed-in-gaza-since-october-7-61738"
+    },
+    {
+      "id": 21,
+      "title": "UN Chief Condemns 'Apparent Indifference' to Civilian Deaths",
+      "summary": "In November 2024, UN Human Rights Chief Volker Turk issued a stark condemnation, citing a report that found nearly 70% of verified fatalities in Gaza were women and children. He accused Israeli forces of showing 'apparent indifference' to the killing of civilians. The report, which verified 8,119 deaths, detailed the killing of 3,588 children and 2,036 women, with the youngest victim being a one-day-old boy and the oldest a 97-year-old woman. Turk's statement highlighted what the UN described as a systematic violation of international humanitarian law, urging accountability for the disproportionate civilian toll.",
+      "date": "2024-11-08",
+      "location": "Gaza",
+      "category": "women/children",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2024/11/8/nearly-70-percent-of-deaths-in-gaza-are-women-and-children-un"
+    },
+    {
+      "id": 22,
+      "title": "Gaza Health Ministry Releases List of 34,344 Identified Victims",
+      "summary": "On September 16, 2024, Gaza's Ministry of Health released a 649-page document listing the names of 34,344 Palestinians who had been killed and identified by August 31. This painstaking act of documentation served as a powerful testament to the human cost of the war, moving beyond statistics to individual identities. Each name on the list represented a life, a family, and a story cut short. The release was an effort to ensure the victims were not forgotten and to provide a record for families and history, amid the overwhelming scale of death and destruction.",
+      "date": "2024-09-16",
+      "location": "Gaza",
+      "category": "citizens",
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Casualties_of_the_Gaza_war"
+    },
+    {
+      "id": 23,
+      "title": "From Joy to Ruin: Family Photos Tell Gaza's Story of Loss",
+      "summary": "A CNN report in October 2025 highlighted the profound change in Gaza through family photos. Palestinians shared images from before the war—weddings, birthdays, family gatherings—juxtaposed with the current reality of loss, displacement, and grief. One man showed a photo of his large, smiling family, noting that most were now dead. These personal albums became tragic memorials, illustrating the immense scale of loss and the destruction of the social fabric. The stories emphasized that behind every casualty figure was a world of love and connection that had been violently erased.",
+      "date": "2025-10-08",
+      "location": "Gaza",
+      "category": "family",
+      "source": "CNN",
+      "link": "https://www.cnn.com/2025/10/08/middleeast/gaza-palestinians-photos-before-after-war-intl-cmd"
+    },
+    {
+      "id": 24,
+      "title": "Thousands in Gaza Killed, Their Identities Lost to War",
+      "summary": "According to OCHA reports in 2025, while the Gaza Ministry of Health had identified over 34,000 victims by mid-2024, tens of thousands more remained unnamed. The process of identification was hampered by the sheer scale of destruction, with many bodies buried under rubble or in mass graves without markers. This created a secondary tragedy for families searching for missing loved ones, unable to confirm their fate or perform proper burial rites. The 'unknowns' represented a profound loss, not just of life, but of identity and dignity in death.",
+      "date": "2025-09-17",
+      "location": "Gaza",
+      "category": "citizens",
+      "source": "UN OCHA",
+      "link": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-17-september-2025"
+    },
+    {
+      "id": 25,
+      "title": "UN Verifies 1,259 Palestinian Children Killed in 2024",
+      "summary": "A UN verification process confirmed the deaths of at least 1,259 Palestinian children in Gaza in 2024, with an additional 4,470 child deaths documented but awaiting full verification. The painstaking work involved cross-referencing records, speaking with witnesses, and confirming identities. This figure, while only a portion of the total reported child casualties, underscored the relentless toll on the youngest and most vulnerable. The report highlighted that children were not just collateral damage but were disproportionately affected by the conflict, losing their lives, homes, and futures.",
+      "date": "2024-12-31",
+      "location": "Gaza",
+      "category": "children",
+      "source": "Factually",
+      "link": "https://factually.co/fact-checks/politics/gaza-child-casualties-065684"
+    },
+    {
+      "id": 26,
+      "title": "A Mother's Final Embrace: Stories from the Rubble",
+      "summary": "Rescue workers and survivors recounted a recurring, heartbreaking scene: pulling mothers from the rubble who had died shielding their children. In multiple airstrikes across Gaza, mothers were found with their arms wrapped around their sons and daughters in a final, protective act. These stories, documented by journalists and aid workers, became a symbol of the conflict's intimate horror. They illustrated the primal instinct to protect one's child, even in the face of certain death, and highlighted the specific tragedy of mothers who could not save their families from the violence.",
+      "date": "2024-10-01",
+      "location": "Gaza",
+      "category": "women/children",
+      "source": "Associated Press",
+      "link": "https://apnews.com/article/gaza-palestinians-families-israel-war-deaths-a9f8bcfe402c17f1f78903eae67b7a7d"
+    },
+    {
+      "id": 27,
+      "title": "A Life of One Day: Newborn Among Gaza's Youngest Victims",
+      "summary": "The UN's report on verified casualties included a tragic detail: the youngest victim was a baby boy, killed when he was just one day old. His death, along with those of other infants and newborns, highlighted the extreme vulnerability of the most fragile lives in a warzone. With the healthcare system collapsed, premature births and deliveries were incredibly dangerous. This story symbolized the complete denial of a future, a life extinguished before it had truly begun, underscoring the indiscriminate nature of the violence that spared neither the eldest nor the newest.",
+      "date": "2024-11-08",
+      "location": "Gaza",
+      "category": "children",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2024/11/8/nearly-70-percent-of-deaths-in-gaza-are-women-and-children-un"
+    },
+    {
+      "id": 28,
+      "title": "97 Years of Life Ended by War: Gaza's Elderly Not Spared",
+      "summary": "Among the verified victims was a 97-year-old woman, the oldest identified in the UN report. Her death represented the loss of a generation that had witnessed decades of conflict and history. Elderly Palestinians were particularly vulnerable during the war, often unable to flee quickly due to mobility issues or chronic illnesses. Many were killed in their homes or while trying to escape. The story of the 97-year-old victim served as a reminder that the conflict claimed lives across the entire spectrum of society, erasing living memories and community pillars.",
+      "date": "2024-11-08",
+      "location": "Gaza",
+      "category": "women/citizens",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2024/11/8/nearly-70-percent-of-deaths-in-gaza-are-women-and-children-un"
+    },
+    {
+      "id": 29,
+      "title": "Beyond the Bombs: Gaza's Children Face a Mental Health Crisis",
+      "summary": "By April 2025, aid organizations warned of a catastrophic mental health crisis among Gaza's children. Survivors exhibited severe trauma, including bedwetting, muteness, panic attacks, and an inability to play. Psychologists reported children drawing only images of death and destruction. The constant exposure to violence, loss of family members, and displacement had created a generation suffering from profound PTSD. With limited mental health services available, experts feared the long-term psychological scars would last a lifetime, hindering the recovery of Gaza's society long after the fighting ended.",
+      "date": "2025-04-29",
+      "location": "Gaza",
+      "category": "children",
+      "source": "The National News",
+      "link": "https://www.thenationalnews.com/news/mena/2025/04/29/gazas-sole-survivors-face-lives-marked-by-tragedy-and-trauma"
+    },
+    {
+      "id": 30,
+      "title": "No Dignity in Death: The Struggle to Bury Gaza's Dead",
+      "summary": "As the death toll mounted, Gaza's residents struggled to grant their loved ones a dignified burial. Overwhelmed hospitals and morgues, and the constant danger, meant many families were forced to bury victims in mass graves, in parks, or even in the courtyards of their homes. The lack of fuel for digging equipment and the scarcity of coffins compounded the horror. This denial of fundamental funeral rites deepened the grief for survivors, who could not mourn properly or visit gravesites, adding a layer of profound psychological anguish to the physical devastation.",
+      "date": "2025-05-01",
+      "location": "Gaza",
+      "category": "citizens",
+      "source": "UN OCHA",
+      "link": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-1-october-2025"
+    },
+    {
+      "id": 31,
+      "title": "The Fight to Tell Gaza's Human Stories",
+      "summary": "Palestinian journalists in Gaza faced immense challenges in documenting the war's human toll. With infrastructure destroyed and constant danger, reporters like Reem Al-Qatawy and Shaimaa Eid focused on human-interest stories to personalize the staggering statistics. They risked their lives to amplify the voices of ordinary families, ensuring their suffering was not reduced to numbers. Their work highlighted the individual tragedies behind the daily casualty counts, from a child's lost toy to a mother's final words. This reporting was a desperate act of preservation, an attempt to maintain a record of humanity in the face of overwhelming devastation and to ensure the world did not forget the people behind the headlines.",
+      "date": "2025-07-01",
+      "location": "Gaza",
+      "category": "citizens",
+      "source": "Al Jazeera Institute",
+      "link": "https://institute.aljazeera.net/en/ajr/article/3283"
+    },
+    {
+      "id": 32,
+      "title": "Photojournalist Exposes Gaza's Hidden Wounds",
+      "summary": "Palestinian photojournalist Shaimaa Eid dedicated her work to exposing the hidden wounds of Gaza. Through her lens, she captured the raw human emotion of the conflict: grief, fear, and fleeting moments of resilience. Her human-interest stories focused on the suffering of ordinary people, particularly women and children, who were often invisible in broader conflict reporting. In July 2025, her work provided a crucial window into the daily struggles for survival and the psychological scars etched on the faces of Gaza's citizens. Her images served as a powerful testament to the enduring human spirit amidst the ruins, forcing the world to confront the individual cost of the war.",
+      "date": "2025-07-07",
+      "location": "Gaza",
+      "category": "citizens",
+      "source": "Prism Reports",
+      "link": "https://prismreports.org/2025/07/07/photojournalist-fight-to-expose-gaza-wounds"
+    },
+    {
+      "id": 33,
+      "title": "Cardinal Pizzaballa Laments 'Inhumanity' in Gaza",
+      "summary": "Cardinal Pierbattista Pizzaballa, the Latin Patriarch of Jerusalem, described the situation in Gaza as a 'disaster' marked by a loss of shared humanity. In a statement, he lamented that there was 'no longer any trust, no human interest of one side in the other.' His words reflected the profound moral and humanitarian crisis unfolding in the region. He spoke of the immense suffering of civilians, particularly children and families, who were trapped in a cycle of violence and despair. The Cardinal's plea was a call for the world to look beyond politics and recognize the shared human dignity of all those affected by the conflict.",
+      "date": "2024-12-01",
+      "location": "Gaza/Jerusalem",
+      "category": "citizens",
+      "source": "Angelus News",
+      "link": "https://angelusnews.com/news/world/israel-hamas-pizzaballa"
+    },
+    {
+      "id": 34,
+      "title": "My Body is in Al-Mawasi, But My Heart is in the North",
+      "summary": "Palestinian journalist Shaimaa Eid penned a poignant essay about her displacement to Al-Mawasi, a so-called 'safe zone' in southern Gaza. Despite her physical safety, she wrote that her heart remained in her home in northern Gaza, which she was forced to flee. Her story captured the deep sense of loss and dislocation felt by hundreds of thousands of displaced Palestinians. It was a narrative of a people torn from their roots, their identities, and their memories, living as refugees in their own land. Her words resonated with many who felt that survival was not just about the body, but also about holding onto a place that no longer existed.",
+      "date": "2025-08-01",
+      "location": "Al-Mawasi, Gaza",
+      "category": "women/citizens",
+      "source": "Declassified UK",
+      "link": "https://www.declassifieduk.org/my-body-is-in-al-mawasi-but-my-heart-is-left-behind-in-northern-gaza"
+    },
+    {
+      "id": 35,
+      "title": "Demographic Breakdown Reveals a War on Families",
+      "summary": "An analysis of Gaza's fatality data by the Washington Institute in May 2025 provided a stark demographic breakdown of the war's impact. The report, based on the Gaza Health Ministry's list, found that of 52,967 identified deaths, 26,124 (49.3%) were adult men, 10,328 (19.5%) were adult women, and 16,506 (31.2%) were children. This data confirmed that women and children, the most vulnerable populations, comprised over half of the identified victims. The statistics painted a clear picture of a conflict that had devastated the very fabric of Palestinian society, wiping out entire family units and leaving a generation of children without parents.",
+      "date": "2025-05-19",
+      "location": "Gaza",
+      "category": "family/women/children",
+      "source": "The Washington Institute",
+      "link": "https://www.washingtoninstitute.org/sites/default/files/pdf/PolicyNote158Epsteinv3.pdf"
+    },
+    {
+      "id": 36,
+      "title": "The Unreliable Data of Loss: A Family's Unending Wait",
+      "summary": "The Washington Institute reported in 2024 that Gaza's fatality data had become 'completely unreliable,' creating a secondary tragedy for families. With no centralized, verifiable system, thousands of missing persons remained unaccounted for. Families of the disappeared were left in a agonizing limbo, unable to confirm if their loved ones were dead, alive, or buried under rubble. This lack of clarity prevented them from grieving, accessing aid, or legal recourse. The story of the missing became a symbol of the war's chaos, where even the basic dignity of being counted and mourned was denied to many.",
+      "date": "2024-05-01",
+      "location": "Gaza",
+      "category": "families",
+      "source": "The Washington Institute",
+      "link": "https://www.washingtoninstitute.org/policy-analysis/gaza-fatality-data-has-become-completely-unreliable"
+    },
+    {
+      "id": 37,
+      "title": "A Child's Plea: 'Dad, I'm Suffocating'",
+      "summary": "In the aftermath of the October 2024 strike that killed 132 members of his family, Waseem Abu Naser recounted a harrowing moment. Trapped under rubble with his 7-year-old son, he heard the child's faint cry: 'Dad, I'm suffocating.' Waseem's desperate reply, 'Take a breath. They're coming to get us out,' was a father's plea in the face of hopelessness. This intimate, terrifying exchange captured the horror experienced by countless families in Gaza, where final moments were spent in darkness and fear. It was a story that distilled the immense tragedy into a single, heart-wrenching conversation between a father and his dying child.",
+      "date": "2024-10-29",
+      "location": "Beit Lahia, Gaza",
+      "category": "family/children",
+      "source": "NPR",
+      "link": "https://apps.npr.org/gaza-building-israel-strike-casualties"
+    },
+    {
+      "id": 38,
+      "title": "UNICEF's Rapid Damage Assessment: Documenting the Devastation",
+      "summary": "As part of its humanitarian response, UNICEF participated in the Rapid Damage Needs Assessment in Gaza in mid-2025. The report went beyond infrastructure to document the human stories of loss and resilience. It included case studies of children who had lost their parents, families living in the ruins of their homes, and communities struggling to find clean water and food. These human-interest stories were crucial for illustrating the scale of the crisis and advocating for increased international aid. They served as a reminder that behind every damaged building was a family trying to rebuild their lives from nothing.",
+      "date": "2025-05-31",
+      "location": "Gaza",
+      "category": "families/children",
+      "source": "UNICEF",
+      "link": "https://www.unicef.org/media/172211/file/State-of-Palestine-Humanitarian-SitRep-31-May-2025.pdf.pdf"
+    },
+    {
+      "id": 39,
+      "title": "The 'Hierarchies in Death': How the World Values Gaza's Victims",
+      "summary": "A 2025 academic study published in the 'Journal of War & Culture Studies' analyzed media coverage of the Gaza war and found a 'hierarchy in death.' The report noted that Palestinian casualties were often reported in passive voice and with less individualization compared to Israeli victims. The lack of human-interest stories for Palestinians meant their deaths were perceived as statistics rather than personal tragedies. This analysis highlighted a failure in global journalism to humanize all victims equally, contributing to a desensitization to the scale of Palestinian suffering and reinforcing a devaluation of their lives in the public consciousness.",
+      "date": "2025-01-01",
+      "location": "Gaza",
+      "category": "citizens",
+      "source": "Taylor & Francis Online",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/21647259.2025.2569080"
+    },
+    {
+      "id": 40,
+      "title": "A Living Cemetery: Gaza's Children Under the Rubble",
+      "summary": "By September 2025, reports estimated that over 10,000 Palestinians remained missing, many of them children feared trapped under the rubble of destroyed buildings. These sites became unofficial cemeteries, with families unable to retrieve their loved ones' bodies for proper burial. Rescue efforts were hampered by a lack of equipment and ongoing hostilities. The story of the missing children became a symbol of the war's enduring cruelty, where a final farewell was impossible. For parents, this meant an unending grief, clinging to a sliver of hope while knowing their children likely lay in the ruins of what was once their home or school.",
+      "date": "2025-09-01",
+      "location": "Gaza",
+      "category": "children/families",
+      "source": "Turkey Today",
+      "link": "https://www.turkiyetoday.com/region/endless-suffering-in-numbers-nearly-16500-children-killed-in-gaza-since-october-7-61738"
+    }
+  ]
+}

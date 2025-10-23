@@ -1,0 +1,75 @@
+{
+  "note": "This list is not exhaustive. It includes significant, documented, and widely reported ceasefire violations or truce breaches involving Israel over the past ~30 years. The nature of 'violation' is often contested, and this list relies on reports from international bodies (UN), reputable news agencies, and human rights organizations.",
+  "ceasefire_violations": [
+    {
+      "id": 1,
+      "conflict_period": "2023-2025 Gaza War",
+      "date_of_ceasefire": "2025-10-10",
+      "date_of_violation": "2025-10-18",
+      "description_of_violation": "Israeli forces killed 11 members of a Palestinian family in Gaza. This was reported as the deadliest single violation of the fragile ceasefire since it took effect eight days prior.",
+      "reporting_source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2025/10/18/israel-kills-11-palestinian-family-members-in-gazas-deadliest-truce-breach",
+      "context": "A ceasefire was brokered by Qatar, Egypt, and the US to end over a year of war. This attack was seen as a major test of the truce's durability."
+    },
+    {
+      "id": 2,
+      "conflict_period": "2021 Gaza War (Operation Guardian of the Walls)",
+      "date_of_ceasefire": "2021-05-21",
+      "date_of_violation": "2021-05-24",
+      "description_of_violation": "Israeli forces fired tear gas and live ammunition at Palestinian protesters near the Gaza-Israel border, injuring dozens. The Israeli military stated it was preventing a breach of the fence.",
+      "reporting_source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2021/5/24/israeli-forces-injure-dozens-of-palestinians-in-gaza",
+      "context": "The ceasefire had just been brokered by Egypt. Protests were held along the border to assert Palestinian right to return to their lands, and the Israeli response was viewed by Palestinians as a violation of the calm."
+    },
+    {
+      "id": 3,
+      "conflict_period": "Post-2014 Gaza War Truce",
+      "date_of_ceasefire": "2014-08-26",
+      "date_of_violation": "Ongoing between 2014-2021",
+      "description_of_violation": "A pattern of violations documented in UN reports. These included Israeli forces opening fire on Palestinian fishermen and farmers near the Gaza perimeter fence, sometimes resulting in deaths or injuries. Hamas and other militant groups also periodically test-fired rockets into the sea.",
+      "reporting_source": "United Nations Office for the Coordination of Humanitarian Affairs (OCHA)",
+      "link": "https://www.ochaopt.org/content/gaza-two-years-after-2014-hostilities-60-percent-households-food-insecure",
+      "context": "The ceasefire ended the 50-day war. While major fighting ceased, low-level violations were frequent. The UN and other agencies regularly documented incidents where Israeli security forces used force against civilians in the Access Restricted Area (ARA) along the border."
+    },
+    {
+      "id": 4,
+      "conflict_period": "2012 Gaza War (Operation Pillar of Defense)",
+      "date_of_ceasefire": "2012-11-21",
+      "date_of_violation": "2012-11-23",
+      "description_of_violation": "Israeli forces shot and killed a 20-year-old Palestinian farmer, Anwar Qdeih, near the border fence in southern Gaza. The Israeli military claimed he had entered a restricted zone.",
+      "reporting_source": "Human Rights Watch",
+      "link": "https://www.hrw.org/news/2012/11/25/israel-gaza-investigate-farmer-s-death-near-border",
+      "context": "Just two days after the Egyptian-brokered ceasefire went into effect, this incident was one of the first major tests of the truce. Human Rights Watch called for an investigation, stating the farmer did not appear to have posed a threat."
+    },
+    {
+      "id": 5,
+      "conflict_period": "2008-2009 Gaza War (Operation Cast Lead)",
+      "date_of_ceasefire": "2009-01-18",
+      "date_of_violation": "2009-01-28",
+      "description_of_violation": "Israeli naval forces opened fire on Palestinian fishermen off the coast of Gaza, wounding at least two. This was part of a broader pattern of restricting access to fishing zones, a key term of the ceasefire.",
+      "reporting_source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2009/jan/28/israel-gaza",
+      "context": "The ceasefire unilaterally declared by Israel was supposed to include easing the blockade. However, fishermen and farmers continued to face attacks from Israeli forces, leading to accusations that Israel was violating the spirit and letter of the truce."
+    },
+    {
+      "id": 6,
+      "conflict_period": "2006 Lebanon War",
+      "date_of_ceasefire": "2006-08-14",
+      "date_of_violation": "Ongoing since 2006",
+      "description_of_violation": "Regular Israeli overflights of Lebanese territory, which the UN Interim Force in Lebanon (UNIFIL) has repeatedly stated constitute violations of UN Security Council Resolution 1701, which ended the war. Other violations include border skirmishes and Israeli military operations inside Lebanese territory.",
+      "reporting_source": "UN Security Council Reports on UNIFIL",
+      "link": "https://unifil.unmissions.org/un-security-council-reports",
+      "context": "Resolution 1701 called for a full cessation of hostilities and the respect of Lebanon's sovereignty. While the border has remained largely calm, UNIFIL has documented thousands of Israeli air violations over the years, which Israel justifies as security reconnaissance."
+    },
+    {
+      "id": 7,
+      "conflict_period": "Golan Heights (Israel-Syria Disengagement)",
+      "date_of_ceasefire": "1974-05-31",
+      "date_of_violation": "Ongoing, with significant spikes",
+      "description_of_violation": "Israel has conducted numerous airstrikes inside Syrian territory against what it claims are Iranian targets and Hezbollah convoys. While not direct combat with Syrian forces, these are considered violations of the 1974 Separation of Forces Agreement and the sovereignty of Syria, with which Israel is technically at peace.",
+      "reporting_source": "Reuters / UNDOF Reports",
+      "link": "https://www.reuters.com/world/middle-east/israeli-airstrikes-syria-kill-two-soldiers-state-media-says-2023-10-23/",
+      "context": "The 1974 agreement established a UN Disengagement Observer Force (UNDOF) zone. Israel's 'war between wars' strategy involves hundreds of airstrikes in Syria, which it argues are necessary to prevent its enemies from gaining a foothold. These actions are technically violations of the long-standing ceasefire agreement."
+    }
+  ]
+}

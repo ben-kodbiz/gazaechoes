@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Echoes of Gaza — Stories</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .submission-form {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    textarea {
+      height: 150px;
+      resize: vertical;
+    }
+    .tags-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 10px 0;
+    }
+    .tag-checkbox {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .btn {
+      background: #c00;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .btn:hover {
+      background: #a00;
+    }
+    .btn-secondary {
+      background: #666;
+    }
+    .btn-secondary:hover {
+      background: #555;
+    }
+    .preview {
+      margin-top: 20px;
+      padding: 15px;
+      background: #f0f0f0;
+      border-radius: 4px;
+    }
+    .notification {
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 4px;
+      display: none;
+    }
+    .notification.success {
+      background: #d4edda;
+      color: #155724;
+      border: 1px solid #c3e6cb;
+    }
+    .notification.error {
+      background: #f8d7da;
+      color: #721c24;
+      border: 1px solid #f5c6cb;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Echoes of Gaza</h1>
+    <p class="tagline">Echoes of Gaza: A Genocide Engineered by Israel, Funded by the Corrupt and Evil US/UK/German/EU allies.</p>
+    <nav class="tabs">
+      <button class="tab-button active" data-tab="stories">Echoes of Gaza</button>
+      <button class="tab-button" data-tab="categories">By Category</button>
+      <button class="tab-button" data-tab="violations">Violation&amp;Complicit</button>
+      <button class="tab-button" data-tab="videos">Videos Gaza</button>
+      <button class="tab-button" data-tab="submit-form">Quick Submit</button>
+    </nav>
+    <div class="controls">
+      <input id="search" placeholder="Search by keyword..." />
+      <button id="darkToggle">Toggle Dark</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="stories-tab" class="tab-content active">
+      <section id="grid" class="grid"></section>
+    </section>
+    
+    <section id="categories-tab" class="tab-content" style="display: none;">
+      <div class="categories-container">
+        <h2>Stories by Category</h2>
+        <div id="categories-list" class="categories-list"></div>
+      </div>
+    </section>
+    
+    <section id="violations-tab" class="tab-content" style="display: none;">
+      <div class="violations-container">
+        <h2>Violations &amp; Complicity</h2>
+        <div id="violations-grid" class="grid"></div>
+      </div>
+    </section>
+    
+    <section id="videos-tab" class="tab-content" style="display: none;">
+      <div class="videos-container">
+        <h2>Videos Gaza</h2>
+        <div id="videos-grid" class="grid"></div>
+        <div class="video-credits">
+          <p><strong>Disclaimer:</strong> Most of these videos come from Thinking Muslim YouTube channel and all credits to them.</p>
+        </div>
+      </div>
+    </section>
+    
+    <section id="submit-form-tab" class="tab-content" style="display: none;">
+      <div class="submission-form">
+        <h2>Quick Story Submission</h2>
+        <form id="quickStoryForm">
+          <div class="form-group">
+            <label for="quickTitle">Story Title:</label>
+            <input type="text" id="quickTitle" name="quickTitle" required placeholder="Enter story title">
+          </div>
+
+          <div class="form-group">
+            <label for="quickLocation">Location:</label>
+            <input type="text" id="quickLocation" name="quickLocation" required placeholder="e.g., Gaza City, Khan Younis, Rafah">
+          </div>
+
+          <div class="form-group">
+            <label for="quickDate">Date (YYYY-MM-DD):</label>
+            <input type="date" id="quickDate" name="quickDate" required>
+          </div>
+
+          <div class="form-group">
+            <label for="quickSummary">Summary:</label>
+            <textarea id="quickSummary" name="quickSummary" required placeholder="Brief summary of the story (200 characters max)"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="quickBody">Story Content:</label>
+            <textarea id="quickBody" name="quickBody" required placeholder="Full story content in plain text"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="quickSource">Source URL:</label>
+            <input type="text" id="quickSource" name="quickSource" placeholder="URL of the source article">
+          </div>
+
+          <div class="form-group">
+            <label>Tags (select all that apply):</label>
+            <div class="tags-container" id="quickTagsContainer">
+              <div class="tag-checkbox">
+                <input type="checkbox" id="quick-tag-children" value="children">
+                <label for="quick-tag-children">Children</label>
+              </div>
+              <div class="tag-checkbox">
+                <input type="checkbox" id="quick-tag-journalists" value="journalists">
+                <label for="quick-tag-journalists">Journalists</label>
+              </div>
+              <div class="tag-checkbox">
+                <input type="checkbox" id="quick-tag-hospitals" value="hospitals">
+                <label for="quick-tag-hospitals">Hospitals</label>
+              </div>
+              <div class="tag-checkbox">
+                <input type="checkbox" id="quick-tag-massacre" value="massacre">
+                <label for="quick-tag-massacre">Massacre</label>
+              </div>
+              <div class="tag-checkbox">
+                <input type="checkbox" id="quick-tag-verified" value="verified">
+                <label for="quick-tag-verified">Verified</label>
+              </div>
+              <div class="tag-checkbox">
+                <input type="checkbox" id="quick-tag-civilian" value="civilian-deaths">
+                <label for="quick-tag-civilian">Civilian Deaths</label>
+              </div>
+              <div class="tag-checkbox">
+                <input type="checkbox" id="quick-tag-press" value="press-freedom">
+                <label for="quick-tag-press">Press Freedom</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <button type="submit" class="btn">Add Story</button>
+            <button type="button" class="btn btn-secondary" id="quickPreviewBtn">Preview</button>
+            <button type="button" class="btn btn-secondary" id="quickResetBtn">Reset</button>
+          </div>
+        </form>
+
+        <div id="quickNotification" class="notification"></div>
+
+        <div id="quickPreviewSection" class="preview" style="display: none;">
+          <h3>Story Preview</h3>
+          <div id="quickPreviewContent"></div>
+        </div>
+        
+        <div class="instructions">
+          <h3>How to Use This Form:</h3>
+          <ol>
+            <li>Paste the content of a verified story into the "Story Content" field</li>
+            <li>Add a title, location, date, and source</li>
+            <li>Select appropriate tags to categorize your story</li>
+            <li>Click "Add Story" and follow the download instructions</li>
+          </ol>
+          <p><strong>Note:</strong> Stories are added to a local markdown file. After adding stories, run <code>python convert_md_to_json.py</code> to update the site.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <template id="cardTpl">
+    <article class="card">
+      <div class="card-body">
+        <h3 class="title"></h3>
+        <p class="summary"></p>
+        <div class="meta"><span class="date"></span> • <span class="location"></span></div>
+        <button class="open">Read Full Story</button>
+      </div>
+    </article>
+  </template>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModal" class="close">✕</button>
+      <h2 id="mTitle"></h2>
+      <div id="mMeta" class="meta"></div>
+      <div id="mBody" class="body"></div>
+      <div id="mSources" class="sources"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>Built for awareness and education. Replace sample placeholders with verified stories and maintain an audit trail.</p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Set today's date as default
+      document.getElementById('quickDate').valueAsDate = new Date();
+      
+      // Setup tabs
+      setupTabs();
+      
+      // Load and render stories for the default active tab
+      loadStories().then(stories => {
+        window._stories = stories;
+        renderStoriesWithFilters(stories);
+      });
+      
+      // Quick submission form
+      const quickForm = document.getElementById('quickStoryForm');
+      const quickPreviewBtn = document.getElementById('quickPreviewBtn');
+      const quickResetBtn = document.getElementById('quickResetBtn');
+      const quickPreviewSection = document.getElementById('quickPreviewSection');
+      const quickNotification = document.getElementById('quickNotification');
+      
+      // Quick preview functionality
+      quickPreviewBtn.addEventListener('click', function() {
+        const formData = getQuickFormData();
+        if (validateQuickForm(formData)) {
+          showQuickPreview(formData);
+          quickPreviewSection.style.display = 'block';
+        }
+      });
+      
+      // Quick reset form functionality
+      quickResetBtn.addEventListener('click', function() {
+        quickForm.reset();
+        document.getElementById('quickDate').valueAsDate = new Date();
+        quickPreviewSection.style.display = 'none';
+        hideQuickNotification();
+      });
+      
+      // Quick form submission
+      quickForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const formData = getQuickFormData();
+        
+        if (validateQuickForm(formData)) {
+          submitQuickStory(formData);
+        }
+      });
+    });
+    
+    async function loadStories(){
+      try {
+        // Load stories from all JSON files (stories01.json, stories02.json, stories03.json)
+        const [resp1, resp2, resp3] = await Promise.all([
+          fetch('stories01.json'),
+          fetch('stories02.json'),
+          fetch('stories03.json')
+        ]);
+        
+        const data1 = await resp1.json();
+        const data2 = await resp2.json();
+        const data3 = await resp3.json();
+        
+        // Extract stories arrays from all files (in case they're nested in { stories: [...] } format)
+        const stories1 = Array.isArray(data1) ? data1 : (data1.stories || []);
+        const stories2 = Array.isArray(data2) ? data2 : (data2.stories || []);
+        const stories3 = Array.isArray(data3) ? data3 : (data3.stories || []);
+        
+        // Combine all arrays of stories
+        const allStories = [...stories1, ...stories2, ...stories3];
+        
+        // Sort stories by date in descending order (latest first)
+        allStories.sort((a, b) => {
+          // Convert date strings to Date objects for comparison
+          const dateA = new Date(a.date);
+          const dateB = new Date(b.date);
+          
+          // Sort in descending order (newer dates first)
+          return dateB - dateA;
+        });
+        
+        return allStories;
+      } catch (error) {
+        console.error('Error loading stories:', error);
+        // Return empty array if there's an error
+        return [];
+      }
+    }
+    
+    function mkCard(story){
+      const tpl = document.getElementById('cardTpl');
+      const node = tpl.content.cloneNode(true);
+      // Remove the image element since we're not using it
+      const imgElement = node.querySelector('.thumb');
+      if (imgElement) {
+        imgElement.remove();
+      }
+      node.querySelector('.title').textContent = story.title;
+      // Use summary field which should be available in both formats
+      // Ensure it's a short summary for the card
+      let summaryText = story.summary || '';
+      // Truncate the summary to a few words if it's too long
+      if (summaryText.length > 120) {
+        summaryText = summaryText.substring(0, 120) + '...';
+      }
+      node.querySelector('.summary').textContent = summaryText;
+      node.querySelector('.date').textContent = story.date;
+      node.querySelector('.location').textContent = story.location;
+      node.querySelector('.open').addEventListener('click', ()=> openModal(story));
+      return node;
+    }
+    
+    function renderGrid(stories){
+      const grid = document.getElementById('grid');
+      grid.innerHTML='';
+      if(stories.length===0){
+        grid.innerHTML='<p style="padding:20px">No stories found.</p>';
+        return;
+      }
+      stories.forEach(s=> grid.appendChild(mkCard(s)));
+    }
+    
+    function renderGrid(stories){
+      const grid = document.getElementById('grid');
+      grid.innerHTML='';
+      if(stories.length===0){
+        grid.innerHTML='<p style="padding:20px">No stories found.</p>';
+        return;
+      }
+      stories.forEach(s=> grid.appendChild(mkCard(s)));
+    }
+    
+    // Function to render categorized stories
+    function renderCategories(stories) {
+      const categoriesContainer = document.getElementById('categories-list');
+      categoriesContainer.innerHTML = '';
+      
+      if(stories.length===0){
+        categoriesContainer.innerHTML='<p style="padding:20px">No stories found.</p>';
+        return;
+      }
+      
+      // Group stories by category (from new JSON structure)
+      const storiesByCategory = {};
+      stories.forEach(story => {
+        const category = story.category || 'Other';
+        if (!storiesByCategory[category]) {
+          storiesByCategory[category] = [];
+        }
+        storiesByCategory[category].push(story);
+      });
+      
+      // Create a section for each category
+      for (const [category, categoryStories] of Object.entries(storiesByCategory)) {
+        const categorySection = document.createElement('div');
+        categorySection.className = 'theme-section';
+        
+        const categoryHeader = document.createElement('h3');
+        categoryHeader.textContent = category;
+        categoryHeader.className = 'theme-header';
+        categorySection.appendChild(categoryHeader);
+        
+        const categoryGrid = document.createElement('div');
+        categoryGrid.className = 'grid'; // Reuse the existing grid class
+        
+        categoryStories.forEach(story => {
+          categoryGrid.appendChild(mkCard(story));
+        });
+        
+        categorySection.appendChild(categoryGrid);
+        categoriesContainer.appendChild(categorySection);
+      }
+    }
+    
+    // Function to get all unique categories from stories
+    function getAllCategories(stories) {
+      const allCategories = new Set();
+      stories.forEach(story => {
+        if (story.category) {
+          allCategories.add(story.category);
+        }
+      });
+      return Array.from(allCategories).sort();
+    }
+    
+    // Function to render category filter UI
+    function renderCategoryFilters(stories) {
+      const categories = getAllCategories(stories);
+      if (categories.length === 0) return '';
+      
+      let filtersHtml = '<div class="tag-filters"><h3>Filter by Category:</h3><div class="tags-container">';
+      categories.forEach(category => {
+        filtersHtml += `<button class="tag-btn" data-category="${category}">${category}</button>`;
+      });
+      filtersHtml += '<button class="tag-btn clear-filter" data-category="all">Clear Filter</button></div></div>';
+      return filtersHtml;
+    }
+    
+    // Function to filter stories by category
+    function filterStoriesByCategory(stories, category) {
+      if (category === 'all') return stories;
+      return stories.filter(story => 
+        story.category && story.category === category
+      );
+    }
+    
+    // Function to render stories with category filtering
+    function renderStoriesWithFilters(stories) {
+      const grid = document.getElementById('grid');
+      
+      // Create filters HTML
+      const filtersHtml = renderCategoryFilters(stories);
+      
+      // Clear grid and add filters at top
+      grid.innerHTML = filtersHtml + '<div id="filtered-stories-grid" class="grid"></div>';
+      
+      // Add event listeners to category buttons
+      document.querySelectorAll('.tag-btn').forEach(button => {
+        button.addEventListener('click', () => {
+          // Remove active class from all buttons
+          document.querySelectorAll('.tag-btn').forEach(btn => {
+            btn.classList.remove('active');
+          });
+          
+          // Add active class to clicked button
+          button.classList.add('active');
+          
+          // Filter stories by selected category
+          const selectedCategory = button.getAttribute('data-category');
+          const filteredStories = filterStoriesByCategory(stories, selectedCategory);
+          renderFilteredStoriesGrid(filteredStories);
+        });
+      });
+      
+      // Render all stories by default
+      renderFilteredStoriesGrid(stories);
+    }
+    
+    // Function to render the filtered stories grid
+    function renderFilteredStoriesGrid(stories) {
+      const filteredGrid = document.getElementById('filtered-stories-grid');
+      filteredGrid.innerHTML = '';
+      
+      if(stories.length === 0) {
+        filteredGrid.innerHTML = '<p style="padding:20px; grid-column: 1 / -1;">No stories match this filter.</p>';
+        return;
+      }
+      
+      stories.forEach(s => filteredGrid.appendChild(mkCard(s)));
+    }
+    
+    function openModal(story){
+      document.getElementById('modal').classList.remove('hidden');
+      document.getElementById('mTitle').textContent = story.title;
+      document.getElementById('mMeta').textContent = story.date + ' • ' + story.location;
+      // Use summary if body_html is not available (for new JSON structure)
+      document.getElementById('mBody').innerHTML = story.body_html || ('<p>'+ (story.summary || '') +'</p>');
+      const srcDiv = document.getElementById('mSources');
+      srcDiv.innerHTML = '<strong>Sources:</strong>';
+      const ul = document.createElement('ul');
+      // Handle both old sources format and new link format
+      if (story.sources && Array.isArray(story.sources)) {
+        // Use the sources array if it exists (old format)
+        story.sources.forEach(s=>{
+          const li = document.createElement('li');
+          li.innerHTML = '<a href="'+s.url+'" target="_blank" rel="noopener">'+s.name+'</a>';
+          ul.appendChild(li);
+        });
+      } else if (story.link) {
+        // Use the link field (new format)
+        const li = document.createElement('li');
+        li.innerHTML = '<a href="'+story.link+'" target="_blank" rel="noopener">'+(story.source || 'Source')+'</a>';
+        ul.appendChild(li);
+      }
+      srcDiv.appendChild(ul);
+    }
+    
+    function closeModal(){ document.getElementById('modal').classList.add('hidden'); }
+    
+    // Tab functionality
+    function setupTabs() {
+      const tabButtons = document.querySelectorAll('.tab-button');
+      const tabContents = document.querySelectorAll('.tab-content');
+      
+      tabButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          // Remove active class from all buttons and contents
+          tabButtons.forEach(btn => btn.classList.remove('active'));
+          tabContents.forEach(content => content.style.display = 'none');
+          
+          // Add active class to clicked button
+          button.classList.add('active');
+          
+          // Show corresponding content
+          const tabId = button.getAttribute('data-tab');
+          const tabElement = document.getElementById(`${tabId}-tab`);
+          if (tabElement) {
+            tabElement.style.display = 'block';
+            
+            // If switching to categories tab, render categorized view
+            if (tabId === 'categories') {
+              renderCategories(window._stories || []);
+            } 
+            // If switching to violations tab, render violations view
+            else if (tabId === 'violations') {
+              loadViolations().then(violations => {
+                renderViolations(violations);
+              });
+            }
+            // If switching to videos tab, render videos view
+            else if (tabId === 'videos') {
+              loadVideos().then(videos => {
+                window._videos = videos; // Store videos in a global variable for search
+                renderVideos(videos);
+              });
+            }
+            // If switching to stories tab, render with tag filters
+            else if (tabId === 'stories') {
+              renderStoriesWithFilters(window._stories || []);
+            }
+          }
+        });
+      });
+    }
+    
+    document.getElementById('closeModal').addEventListener('click', closeModal);
+    document.getElementById('darkToggle').addEventListener('click', ()=> document.body.classList.toggle('dark'));
+    
+    document.getElementById('search').addEventListener('input', async (e)=>{
+      const q = e.target.value.trim().toLowerCase();
+      const stories = window._stories || [];
+      if(!q) {
+        // Show all stories on the active tab
+        const activeTab = document.querySelector('.tab-button.active').getAttribute('data-tab');
+        if (activeTab === 'stories') {
+          renderStoriesWithFilters(stories);
+        } else if (activeTab === 'categories') {
+          renderCategories(stories);
+        } else if (activeTab === 'videos') {
+          renderVideos(window._videos || []);
+        }
+        return;
+      }
+      
+      // For videos, we need to get the current videos array
+      let currentContent = [];
+      const activeTab = document.querySelector('.tab-button.active').getAttribute('data-tab');
+      
+      if (activeTab === 'stories') {
+        currentContent = stories;
+      } else if (activeTab === 'categories') {
+        currentContent = stories; // Categories use the same stories array
+      } else if (activeTab === 'videos') {
+        currentContent = window._videos || [];
+      }
+      
+      const filtered = currentContent.filter(s=> (s.title+s.summary+s.location+s.category).toLowerCase().includes(q));
+      
+      // Show filtered results on the active tab
+      if (activeTab === 'stories') {
+        renderStoriesWithFilters(filtered);
+      } else if (activeTab === 'categories') {
+        renderCategories(filtered);
+      } else if (activeTab === 'videos') {
+        renderVideos(filtered);
+      }
+    });
+    
+    // Quick submission form functions
+    function getQuickFormData() {
+      return {
+        title: document.getElementById('quickTitle').value,
+        location: document.getElementById('quickLocation').value,
+        date: document.getElementById('quickDate').value,
+        summary: document.getElementById('quickSummary').value,
+        body: document.getElementById('quickBody').value,
+        source: document.getElementById('quickSource').value,
+        tags: getQuickSelectedTags()
+      };
+    }
+    
+    function getQuickSelectedTags() {
+      const checkboxes = document.querySelectorAll('#quickTagsContainer input[type="checkbox"]:checked');
+      return Array.from(checkboxes).map(cb => cb.value);
+    }
+    
+    function validateQuickForm(data) {
+      if (!data.title.trim()) {
+        showQuickNotification('Please enter a title', 'error');
+        return false;
+      }
+      
+      if (!data.location.trim()) {
+        showQuickNotification('Please enter a location', 'error');
+        return false;
+      }
+      
+      if (!data.date) {
+        showQuickNotification('Please enter a date', 'error');
+        return false;
+      }
+      
+      if (!data.summary.trim()) {
+        showQuickNotification('Please enter a summary', 'error');
+        return false;
+      }
+      
+      if (!data.body.trim()) {
+        showQuickNotification('Please enter story content', 'error');
+        return false;
+      }
+      
+      if (data.tags.length === 0) {
+        showQuickNotification('Please select at least one tag', 'error');
+        return false;
+      }
+      
+      return true;
+    }
+    
+    function showQuickPreview(data) {
+      const previewHtml = `
+        <h4>${data.title}</h4>
+        <p><strong>Location:</strong> ${data.location}</p>
+        <p><strong>Date:</strong> ${data.date}</p>
+        <p><strong>Summary:</strong> ${data.summary}</p>
+        <p><strong>Content:</strong> ${data.body.substring(0, 200)}${data.body.length > 200 ? '...' : ''}</p>
+        <p><strong>Tags:</strong> ${data.tags.join(', ')}</p>
+        <p><strong>Source:</strong> ${data.source || 'Not specified'}</p>
+      `;
+      document.getElementById('quickPreviewContent').innerHTML = previewHtml;
+    }
+    
+    function submitQuickStory(data) {
+      // Create YAML frontmatter and content
+      const frontmatter = `---
+title: "${data.title}"
+location: "${data.location}"
+date: "${data.date}"
+tags: [${data.tags.map(tag => `"${tag}"`).join(', ')}]
+source: "${data.source || ''}"
+verified: ${data.tags.includes('verified')}
+---
+
+${data.body}`;
+
+      // Create filename from title (replace spaces with underscores, remove special characters)
+      const filename = data.title.toLowerCase()
+        .replace(/[^a-z0-9]/g, '_')
+        .replace(/_+/g, '_')
+        .replace(/^_|_$/g, '') + '.md';
+      
+      // Create a markdown file content
+      const content = frontmatter;
+      
+      // Create a Blob with the content
+      const blob = new Blob([content], { type: 'text/markdown' });
+      const url = URL.createObjectURL(blob);
+      
+      // Create a link to download the file
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = filename;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      
+      showQuickNotification(`Story saved as "${filename}". Add to stories/ folder and run "python convert_md_to_json.py" to update the site.`, 'success');
+    }
+    
+    function showQuickNotification(message, type) {
+      const notification = document.getElementById('quickNotification');
+      notification.textContent = message;
+      notification.className = `notification ${type}`;
+      notification.style.display = 'block';
+    }
+    
+    function hideQuickNotification() {
+      const notification = document.getElementById('quickNotification');
+      notification.style.display = 'none';
+    }
+    
+    // Function to load violations data from complicit.json and iscs.json
+    async function loadViolations() {
+      try {
+        const violations = [];
+        
+        // Load complicit.json
+        try {
+          const complicitResponse = await fetch('complicit.json');
+          if (complicitResponse.ok) {
+            const complicitData = await complicitResponse.json();
+            if (complicitData.reports_of_assistance) {
+              // Convert complicit data to card format
+              complicitData.reports_of_assistance.forEach((item, index) => {
+                violations.push({
+                  id: `complicit-${item.id || index}`,
+                  title: item.title,
+                  summary: item.description_of_assistance,
+                  date: item.year,
+                  location: item.assisting_country,
+                  body_html: `<p><strong>Context & Allegations:</strong> ${item.context_and_allegations}</p><p><strong>Reporting Source:</strong> ${item.reporting_source}</p>`,
+                  link: item.link,
+                  category: 'Complicity Report'
+                });
+              });
+            }
+          }
+        } catch (error) {
+          console.error('Error loading complicit.json:', error);
+        }
+        
+        // Load iscs.json
+        try {
+          const iscsResponse = await fetch('iscs.json');
+          if (iscsResponse.ok) {
+            const iscsData = await iscsResponse.json();
+            // Assuming iscs.json has a similar structure to complicit.json
+            if (iscsData && Array.isArray(iscsData)) {
+              iscsData.forEach((item, index) => {
+                violations.push({
+                  id: `iscs-${index}`,
+                  title: item.title || 'Untitled Report',
+                  summary: item.description || item.summary || 'No description available',
+                  date: item.year || 'Unknown date',
+                  location: item.country || item.assisting_country || 'Unknown location',
+                  body_html: item.body_html || item.description || item.summary || 'No detailed content available',
+                  link: item.link || '#',
+                  category: 'ISC Report'
+                });
+              });
+            } else if (iscsData.reports_of_assistance) {
+              // If iscs.json has same structure as complicit.json
+              iscsData.reports_of_assistance.forEach((item, index) => {
+                violations.push({
+                  id: `iscs-${item.id || index}`,
+                  title: item.title,
+                  summary: item.description_of_assistance,
+                  date: item.year,
+                  location: item.assisting_country,
+                  body_html: `<p><strong>Context & Allegations:</strong> ${item.context_and_allegations}</p><p><strong>Reporting Source:</strong> ${item.reporting_source}</p>`,
+                  link: item.link,
+                  category: 'ISC Report'
+                });
+              });
+            }
+          }
+        } catch (error) {
+          console.error('Error loading iscs.json:', error);
+        }
+        
+        // Sort violations by date in descending order (latest first)
+        violations.sort((a, b) => {
+          // Compare years if available, otherwise use IDs for sorting
+          const dateA = a.date || a.id;
+          const dateB = b.date || b.id;
+          
+          // Try to extract year from date string if it contains years
+          const yearA = dateA.match(/\d{4}/) ? parseInt(dateA.match(/\d{4}/)[0]) : 0;
+          const yearB = dateB.match(/\d{4}/) ? parseInt(dateB.match(/\d{4}/)[0]) : 0;
+          
+          // Sort by year in descending order (newer years first)
+          if (yearB !== yearA) {
+            return yearB - yearA;
+          }
+          
+          // If years are the same or not available, sort by ID
+          return a.id > b.id ? -1 : 1;
+        });
+        
+        return violations;
+      } catch (error) {
+        console.error('Error loading violations:', error);
+        return [];
+      }
+    }
+    
+    // Function to render violations in the grid
+    function renderViolations(violations) {
+      const violationsGrid = document.getElementById('violations-grid');
+      violationsGrid.innerHTML = '';
+      
+      if(violations.length === 0) {
+        violationsGrid.innerHTML = '<p style="padding:20px">No violation or complicity reports found.</p>';
+        return;
+      }
+      
+      violations.forEach(v => violationsGrid.appendChild(mkCard(v)));
+    }
+    
+    // Function to load videos from videos.txt
+    async function loadVideos() {
+      try {
+        const response = await fetch('videos.txt');
+        const text = await response.text();
+        
+        // Split the text by newlines and filter out empty lines
+        const videoUrls = text.split('\n').filter(url => url.trim() !== '');
+        
+        // Create video objects with the necessary properties for mkCard function
+        const videos = [];
+        for (let i = 0; i < videoUrls.length; i++) {
+          const url = videoUrls[i];
+          
+          // Extract video ID from YouTube URL
+          let videoId = '';
+          const regExp = /^.*(youtu\.be\/|v\/|u\/\w\/|embed\/|watch\?v=|&v=)([^#&?]*).*/;
+          const match = url.match(regExp);
+          if (match && match[2].length === 11) {
+            videoId = match[2];
+          }
+          
+          // Generate thumbnail URL
+          const thumbnailUrl = `https://img.youtube.com/vi/${videoId}/mqdefault.jpg`;
+          
+          // Create a cleaner title without the video ID
+          const title = `Video ${i + 1}`;
+          
+          videos.push({
+            id: `video-${i}`,
+            title: title,
+            summary: '', // Remove the summary text
+            date: '', // Remove the date
+            location: '', // Remove the location
+            thumbnail: thumbnailUrl, // Add thumbnail property
+            body_html: `<div class="youtube-embed-container">
+                          <iframe width="100%" height="315" 
+                            src="https://www.youtube.com/embed/${videoId}" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                          </iframe>
+                        </div>`,
+            link: url,
+            category: 'Video Content'
+          });
+        }
+        
+        return videos;
+      } catch (error) {
+        console.error('Error loading videos:', error);
+        return [];
+      }
+    }
+    
+    // Function to render videos in the grid
+    function renderVideos(videos) {
+      const videosGrid = document.getElementById('videos-grid');
+      videosGrid.innerHTML = '';
+      
+      if(videos.length === 0) {
+        videosGrid.innerHTML = '<p style="padding:20px">No videos found.</p>';
+        return;
+      }
+      
+      videos.forEach(v => {
+        const tpl = document.getElementById('cardTpl');
+        const node = tpl.content.cloneNode(true);
+        
+        // Update the card with video information
+        node.querySelector('.title').textContent = v.title;
+        
+        // Only show summary if it's not empty
+        if (v.summary) {
+          node.querySelector('.summary').textContent = v.summary;
+        } else {
+          // Hide the summary element if empty
+          node.querySelector('.summary').style.display = 'none';
+        }
+        
+        // Only show meta (date and location) if they're not empty
+        if (v.date && v.location) {
+          node.querySelector('.date').textContent = v.date;
+          node.querySelector('.location').textContent = v.location;
+        } else {
+          // Hide the meta element if date or location is empty
+          node.querySelector('.meta').style.display = 'none';
+        }
+        
+        // Add thumbnail to the card if available
+        if (v.thumbnail) {
+          // Create a thumbnail element and insert it after the title
+          const cardBody = node.querySelector('.card-body');
+          const thumbDiv = document.createElement('div');
+          thumbDiv.className = 'video-thumbnail';
+          thumbDiv.style = 'margin: 10px 0; text-align: center;';
+          thumbDiv.innerHTML = `<img src="${v.thumbnail}" alt="Video thumbnail" style="width: 100%; max-height: 180px; object-fit: cover; border-radius: 8px;">`;
+          
+          // Insert after the title
+          const titleElement = node.querySelector('.title');
+          titleElement.parentNode.insertBefore(thumbDiv, titleElement.nextSibling);
+        }
+        
+        // For videos, the "Read Full Story" button will open the modal with embedded video
+        node.querySelector('.open').addEventListener('click', ()=> openModal(v));
+        node.querySelector('.open').textContent = 'Watch Video'; // Change button text for videos
+        
+        videosGrid.appendChild(node);
+      });
+    }
+  </script>
+</body>
+</html>
